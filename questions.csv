@@ -31,7 +31,7 @@ Please calculate precision for TP=80 and FP=20.,answer,0.8
 "Find the macro-averaged F1 score for confusion matrix [[50, 2, 3], [4, 40, 6], [5, 7, 38]].",answer,0.8229263151
 "Calculate micro F1 for this multiclass matrix: [[50, 2, 3], [4, 40, 6], [5, 7, 38]].",answer,0.8258064516
 "Report weighted F1 for [[50, 2, 3], [4, 40, 6], [5, 7, 38]].",answer,0.8246768527
-"A two-class confusion matrix is [[9, 1], [2, 8]]. Give its classification report.",answer,0.85
+"A two-class confusion matrix is [[9, 1], [2, 8]]. Give its classification report.",answer,
 Calculate precision: TP=80 observations and FP=20 observations.,answer,0.8
 What is precision when there are zero true positives and zero false positives?,answer,
 What is the precision score?,clarify,

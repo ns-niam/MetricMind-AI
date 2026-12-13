@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import ast
 import json
 import math
 import os
@@ -346,6 +347,12 @@ def calculate_single_binary_metric(
         return safe_divide(counts["fn"], counts["fn"] + counts["tp"])
     if metric == "fdr":
         return safe_divide(counts["fp"], counts["fp"] + counts["tp"])
+
+    if metric == "jaccard":
+        return safe_divide(
+            counts["tp"],
+            counts["tp"] + counts["fp"] + counts["fn"],
+        )
 
     full = {name: validate_count(raw_values[name], name.upper()) for name in ("tp", "fp", "fn", "tn")}
     result = calculate_binary_metrics(
@@ -728,6 +735,28 @@ def reply(message: str) -> Dict[str, Any]:
     if not isinstance(message, str) or not message.strip():
         return _clarify("Please enter a classification evaluation question.")
 
+    # Deterministically inspect a matrix explicitly written by the user.
+    # This prevents the LLM from misclassifying malformed or zero matrices.
+    matrix_match = re.search(
+        r"\[\s*\[.*?\]\s*(?:,\s*\[.*?\]\s*)+\]",
+        message,
+        re.DOTALL,
+    )
+    explicit_matrix = None
+
+    if matrix_match:
+        try:
+            candidate = ast.literal_eval(matrix_match.group(0))
+            if isinstance(candidate, (list, tuple)) and all(
+                isinstance(row, (list, tuple)) for row in candidate
+            ):
+                explicit_matrix = candidate
+                normalize_confusion_matrix(explicit_matrix)
+        except MetricInputError as error:
+            return _clarify(str(error))
+        except (ValueError, SyntaxError):
+            explicit_matrix = None
+
     try:
         data = read_question(message)
     except ModelResponseError:
@@ -749,6 +778,42 @@ def reply(message: str) -> Dict[str, Any]:
         "classification_report": "multiclass_evaluation",
         "multiclass": "multiclass_evaluation",
     }.get(request_type, request_type)
+
+    if explicit_matrix is not None:
+        data = dict(data)
+        data["confusion_matrix"] = explicit_matrix
+
+        if request_type not in (
+            "single_metric",
+            "all_metrics",
+            "multiclass_evaluation",
+        ):
+            request_type = "multiclass_evaluation"
+
+    # Deterministically detect requests for one averaged metric.
+    # This prevents a full classification report when only one score is requested.
+    average_match = re.search(
+        r"\b(macro|micro|weighted)(?:[-\s]+averaged?)?[-\s]+"
+        r"(precision|recall|specificity|f1(?:[-\s]+score)?|f[-\s]?beta)\b",
+        message,
+        re.IGNORECASE,
+    )
+
+    if explicit_matrix is not None and average_match:
+        average_name = average_match.group(1).lower()
+        metric_name = average_match.group(2).lower()
+        metric_name = re.sub(r"[-\s]+", "", metric_name)
+
+        if metric_name.startswith("f1"):
+            metric_name = "f1"
+        elif metric_name in ("fbeta", "fb"):
+            metric_name = "fbeta"
+
+        data = dict(data)
+        data["confusion_matrix"] = explicit_matrix
+        data["average"] = average_name
+        data["metric"] = metric_name
+        request_type = "single_metric"
 
     if request_type == "single_metric":
         return _handle_single_metric(data)

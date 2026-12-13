@@ -57,6 +57,11 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Print only failures and the final summary.",
     )
+    parser.add_argument(
+        "--show-output",
+        action="store_true",
+        help="Show the bot's actual response for every test case.",
+    )
     return parser.parse_args()
 
 
@@ -260,6 +265,11 @@ def main() -> int:
                 print("PASS {:02d} [{}] {}".format(
                     case_number, expected_type.upper(), case["message"]
                 ))
+
+            if args.show_output and isinstance(result, dict):
+                print("     Actual response:")
+                print("     " + result["text"].replace("\\n", "\\n     "))
+                print()
         else:
             failed += 1
             failures.append((case_number, case["message"], detail))
