@@ -11,7 +11,7 @@ from typing import Any, Dict, List, Optional, Sequence
 
 MODEL = os.environ.get("OLLAMA_MODEL", "qwen3.5:9b-q4_K_M")
 OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "http://localhost:11434").rstrip("/")
-REQUEST_TIMEOUT = 120
+REQUEST_TIMEOUT = 600
 
 INSTRUCTIONS = """You are the information-extraction component of MetricMind AI.
 The topic is machine-learning classification evaluation using confusion matrices.
@@ -502,13 +502,18 @@ def read_question(message: str) -> Dict[str, Any]:
         "stream": False,
         "format": "json",
         "think": False,
-        "options": {"temperature": 0},
+        "keep_alive": "30m",
+        "options": {
+            "temperature": 0,
+            "num_predict": 128,
+            "num_ctx": 2048
+        
+       },
         "messages": [
-            {"role": "system", "content": INSTRUCTIONS},
-            {"role": "user", "content": message.strip()},
-        ],
-    }
-
+           {"role": "system", "content": INSTRUCTIONS},
+           {"role": "user", "content": message.strip()},
+    ],
+}
     request = urllib.request.Request(
         OLLAMA_HOST + "/api/chat",
         data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),

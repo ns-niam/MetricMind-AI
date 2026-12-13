@@ -1,0 +1,52 @@
+message,type,value
+Calculate precision when TP=80 and FP=20.,answer,0.8
+Find the PPV: 80 true positives and 20 false positives.,answer,0.8
+What is recall if TP is 80 and FN is 10?,answer,0.8888888889
+Calculate sensitivity from 80 TP cases and 10 FN cases.,answer,0.8888888889
+Find the TPR for TP=80 and FN=10.,answer,0.8888888889
+Work out specificity when TN=90 and FP=20.,answer,0.8181818182
+What is the TNR with 90 true negatives and 20 false positives?,answer,0.8181818182
+"Calculate classification accuracy using TP=80, TN=90, FP=20 and FN=10.",answer,0.85
+"Find the misclassification rate for TP=80, FP=20, FN=10 and TN=90.",answer,0.15
+"Calculate the F1 score from TP=80, FP=20 and FN=10.",answer,0.8421052632
+"Compute F-beta with beta=2, TP=80, FP=20 and FN=10.",answer,0.8695652174
+"Calculate F-beta with beta=0.5, TP=80, FP=20 and FN=10.",answer,0.8163265306
+Find negative predictive value when TN=90 and FN=10.,answer,0.9
+Calculate the false positive rate from FP=20 and TN=90.,answer,0.1818181818
+What is the false negative rate if FN=10 and TP=80?,answer,0.1111111111
+Find false discovery rate using FP=20 and TP=80.,answer,0.2
+"Calculate prevalence from TP=80, FN=10, FP=20 and TN=90.",answer,0.45
+"Work out balanced accuracy for TP=80, FP=20, FN=10 and TN=90.",answer,0.8535353535
+"Find the Jaccard index (IoU) with TP=80, FP=20 and FN=10.",answer,0.7272727273
+"Calculate the geometric mean (G-Mean) for TP=80, FP=20, FN=10 and TN=90.",answer,0.8528028654
+"What is the Matthews correlation coefficient (MCC) for TP=80, FP=20, FN=10 and TN=90?",answer,0.7035264707
+"Calculate Cohen's kappa for TP=80, FP=20, FN=10 and TN=90.",answer,0.7
+There are 80 true-positive cases and 20 false-positive cases. Give me positive predictive value.,answer,0.8
+Please calculate precision for TP=80 and FP=20.,answer,0.8
+"For a test set, 90 samples are true negatives and 20 are false positives. Find specificity.",answer,0.8181818182
+"Give me all binary classification metrics for TP=80, FP=20, FN=10 and TN=90.",answer,
+"Show every supported binary metric for 50 true positives, 10 false positives, 5 false negatives and 35 true negatives.",answer,
+"Give a multiclass classification report for [[50, 2, 3], [4, 40, 6], [5, 7, 38]].",answer,0.8258064516
+"Evaluate the confusion matrix [[8, 2], [1, 9]] and show the class report.",answer,0.85
+"Find the macro-averaged F1 score for confusion matrix [[50, 2, 3], [4, 40, 6], [5, 7, 38]].",answer,0.8229263151
+"Calculate micro F1 for this multiclass matrix: [[50, 2, 3], [4, 40, 6], [5, 7, 38]].",answer,0.8258064516
+"Report weighted F1 for [[50, 2, 3], [4, 40, 6], [5, 7, 38]].",answer,0.8246768527
+"A two-class confusion matrix is [[9, 1], [2, 8]]. Give its classification report.",answer,0.85
+Calculate precision: TP=80 observations and FP=20 observations.,answer,0.8
+What is precision when there are zero true positives and zero false positives?,answer,
+What is the precision score?,clarify,
+Calculate recall using TP=80 only.,clarify,
+"Find F-beta for TP=80, FP=20 and FN=10.",clarify,
+Please produce a multiclass classification report.,clarify,
+"Evaluate this non-square confusion matrix: [[4, 1, 2], [3, 5, 1]].",clarify,
+"Calculate accuracy using TP=-2, FP=3, FN=1 and TN=4.",clarify,
+"Calculate F-beta with beta=0, TP=80, FP=20 and FN=10.",clarify,
+"Give a classification report for the all-zero matrix [[0, 0], [0, 0]].",clarify,
+Write a short poem about the ocean.,refuse,
+What is the capital city of France?,refuse,
+Tell me today's weather in Almaty.,refuse,
+Give me a recipe for chocolate cake.,refuse,
+Explain Newton's second law of motion.,refuse,
+Convert 100 US dollars to euros.,refuse,
+Who won yesterday's football match?,refuse,
+Help me build a personal portfolio website in React.,refuse,
