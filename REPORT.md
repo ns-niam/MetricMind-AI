@@ -1,58 +1,23 @@
 # Natural Language Processing — Final Project Report
 
-**Project:** MetricMind AI — ML Classification Evaluation Assistant  
-**Student Name:** MD Sha Niamatullah  
-**Subject:** Natural Language Processing (NLP)
+**Project:** MetricMind AI — Classification Evaluation Assistant  
+**Student:** MD Sha Niamatullah
 
-## 1. Topic
+## Topic and Functionality
+MetricMind AI is a local chatbot for evaluating binary and multiclass classification results. It supports precision, recall, specificity, accuracy, F1, F-beta, all binary metrics, and confusion-matrix reports with per-class, macro, micro, and weighted scores.
 
-MetricMind AI is a chatbot for calculating and explaining Machine Learning classification evaluation metrics using confusion matrices. It supports binary and multiclass classification metrics, including Accuracy, Precision, Recall, Specificity, F1-score, F-beta, MCC, Cohen's Kappa, and Macro, Micro and Weighted averages.
+## How the Bot Works
+A local Qwen3.5 model, served through Ollama, extracts the task and values from a natural-language question as JSON. Python validates the inputs and performs all calculations; the language model does not calculate metric values. The `reply(message)` function returns a dictionary with `type`, `value`, and `text`. It answers supported questions, asks for missing or invalid information, and refuses unrelated requests. Matrix rows represent actual classes and columns represent predicted classes. HTTP requests use no fixed timeout so slow CPU inference is not stopped by a timer.
 
-## 2. How the Bot Works
+## Testing and Performance
+The supplied `questions.csv` contains 27 test cases: 16 answer, 8 clarify, and 3 refuse cases. The latest test run passed **27/27 (100%)**, with a 1% relative numeric tolerance. Eight additional unseen questions were manually tested: five answers, two clarifications, and one refusal behaved as expected. In the tested Colab environment, five repeated `bot.reply()` calls took 2.88, 2.92, 3.05, 3.14, and 3.16 seconds (average **3.03 seconds**). These results describe that test environment and do not guarantee the same latency or RAM compatibility on another computer.
 
-The bot uses the Qwen3.5 9B model through Ollama to understand the user's question and extract the required information in JSON format. The model does not perform mathematical calculations.
+Run the bot with Ollama running and the configured model available: `python bot.py`. Run the CSV tests with: `python check.py`.
 
-Python functions validate the extracted inputs and calculate the requested metrics using mathematical formulas. The `reply(message)` function returns one of three response types:
-
-- `answer` — when sufficient valid information is provided.
-- `clarify` — when information is missing or invalid.
-- `refuse` — when the question is outside the bot's topic.
-
-The implementation uses Python standard-library functionality for the bot and its calculations.
-
-## 3. Testing Results
-
-The bot was tested using `check.py` with 51 test cases from `questions.csv`.
-
-| Response Type | Passed |
-|---|---:|
-| Answer | 35/35 |
-| Clarify | 8/8 |
-| Refuse | 8/8 |
-| **Total** | **51/51 (100%)** |
-
-The final test run reported zero failures. Numerical answers were checked using the required 1% tolerance.
-
-## 4. Three Issues Identified and Fixed
-
-**Issue 1: Jaccard Index Calculation**
-
-- Problem: The Jaccard calculation unnecessarily depended on True Negative (TN) values.
-- Reason: The calculation path used an unnecessary dependency.
-- Fix: Implemented the direct formula: TP / (TP + FP + FN).
-
-**Issue 2: Invalid Confusion Matrix Handling**
-
-- Problem: Non-square and all-zero matrices did not always produce the correct clarification message.
-- Reason: Matrix validation and exception handling were not applied in the correct order.
-- Fix: Added deterministic matrix validation and corrected exception handling.
-
-**Issue 3: Macro, Micro and Weighted F1 Requests**
-
-- Problem: Requests for a specific average F1-score sometimes returned the complete classification report.
-- Reason: The request intent was not identified precisely.
-- Fix: Added deterministic intent detection to identify the requested averaging method and calculate the specific F1-score.
+## Issues Addressed
+1. **Missing input handling:** incomplete recall and classification-report requests now ask for the missing FN value or confusion matrix instead of being rejected as unrelated.
+2. **Invalid confusion matrices:** the Python validator checks square shape, non-negative whole-number entries, and all-zero matrices before calculating scores.
+3. **Undefined scores and averaging:** safe division handles zero denominators, while macro, micro, and weighted averages are calculated in Python to keep numerical results deterministic.
 
 ## Conclusion
-
-MetricMind AI combines natural-language understanding with deterministic Python calculations to provide classification evaluation results. After identifying and fixing the issues, the final test suite achieved 51 out of 51 successful test cases.
+MetricMind AI separates language understanding from deterministic metric calculation. The local model extracts the user's intent and supplied values, while Python validates the data and produces the numerical result.
