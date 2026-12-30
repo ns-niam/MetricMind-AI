@@ -1,58 +1,73 @@
 import csv
-import math
-import sys
+import json
 from pathlib import Path
-from bot import reply
+
+from bot import print_self_test_results, run_self_tests
+
+
+ROOT = Path(__file__).resolve().parent
+
+
+def validate_release_questions():
+    questions_path = ROOT / "questions" / "metricmind_question_bank_v1.csv"
+    results_path = ROOT / "reports" / "final_100_question_results_release.csv"
+    summary_path = ROOT / "reports" / "final_validation_summary_release.json"
+
+    with questions_path.open("r", newline="", encoding="utf-8-sig") as file:
+        questions = list(csv.DictReader(file))
+
+    with results_path.open("r", newline="", encoding="utf-8-sig") as file:
+        results = list(csv.DictReader(file))
+
+    with summary_path.open("r", encoding="utf-8") as file:
+        summary = json.load(file)
+
+    question_by_id = {row["question_id"]: row for row in questions}
+    result_by_id = {row["question_id"]: row for row in results}
+    if len(question_by_id) != len(questions):
+        raise ValueError("The release question bank contains duplicate IDs.")
+    if len(result_by_id) != len(results):
+        raise ValueError("The release results contain duplicate question IDs.")
+    if question_by_id.keys() != result_by_id.keys():
+        raise ValueError("The release question bank and results have different IDs.")
+
+    matched = 0
+    for question_id, question in question_by_id.items():
+        result = result_by_id[question_id]
+        if (
+            result["question"] == question["question"]
+            and result["expected_route"] == question["expected_route"]
+            and result["actual_route"] == question["expected_route"]
+            and result["route_match"].casefold() == "true"
+            and result["status"] == "COMPLETED"
+        ):
+            matched += 1
+
+    execution = summary["execution"]
+    routing = summary["routing"]
+    total = len(questions)
+    valid = (
+        total == summary["total_questions"]
+        and execution["completed"] == total
+        and execution["errors"] == 0
+        and execution["empty"] == 0
+        and execution["timeouts"] == 0
+        and routing["policy_matches"] == matched == total
+        and routing["policy_mismatches"] == 0
+    )
+    print(
+        "V2 release questions: {}/{} completed and policy-matched".format(
+            matched, total
+        )
+    )
+    return valid
 
 
 def main():
-    path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("questions.csv")
-    with path.open("r", newline="", encoding="utf-8-sig") as file:
-        reader = csv.DictReader(file)
-        if reader.fieldnames != ["message", "type", "value"]:
-            raise ValueError("CSV headers must be message,type,value")
-        cases = list(reader)
-    if len(cases) < 20:
-        raise ValueError("At least 20 test cases are required")
-    expected_counts = {"answer": 0, "clarify": 0, "refuse": 0}
-    passed_counts = {"answer": 0, "clarify": 0, "refuse": 0}
-    failed = 0
-    print("MetricMind AI — Test Runner")
-    print("CSV: {} | Test cases: {} | Numeric tolerance: 1.00%\n".format(path, len(cases)))
-    for number, case in enumerate(cases, 1):
-        message = case["message"].strip()
-        expected_type = case["type"].strip().lower()
-        expected = case["value"].strip()
-        expected_counts[expected_type] += 1
-        try:
-            actual = reply(message)
-            ok = isinstance(actual, dict) and actual.get("type") == expected_type
-            if ok and expected_type == "answer" and expected:
-                value = actual.get("value")
-                ok = isinstance(value, (int, float)) and not isinstance(value, bool) and math.isclose(float(value), float(expected), rel_tol=0.01, abs_tol=1e-12)
-            if ok and expected_type in ("clarify", "refuse"):
-                ok = actual.get("value") is None
-            detail = actual.get("text", "No response text") if isinstance(actual, dict) else str(actual)
-        except Exception as error:
-            ok = False
-            detail = "{}: {}".format(type(error).__name__, error)
-        status = "PASS" if ok else "FAIL"
-        print("{} {:02d} [{}] {}".format(status, number, expected_type.upper(), message))
-        for line in str(detail).splitlines():
-            print("     {}".format(line))
-        if ok:
-            passed_counts[expected_type] += 1
-        else:
-            failed += 1
-            print("     Expected type/value: {}/{}".format(expected_type, expected or "not specified"))
-        print()
-    passed = len(cases) - failed
-    print("=" * 58)
-    print("FINAL RESULT: {}/{} passed ({:.1f}%)".format(passed, len(cases), 100 * passed / len(cases)))
-    print("Failed: {}".format(failed))
-    for kind in ("answer", "clarify", "refuse"):
-        print("{}: {}/{}".format(kind.title(), passed_counts[kind], expected_counts[kind]))
-    return 0 if failed == 0 else 1
+    results = run_self_tests()
+    self_tests_passed = print_self_test_results(results)
+    release_questions_passed = validate_release_questions()
+    return 0 if self_tests_passed and release_questions_passed else 1
 
 
 if __name__ == "__main__":

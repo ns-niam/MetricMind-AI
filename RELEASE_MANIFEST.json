@@ -1,0 +1,33 @@
+{
+  "project": "MetricMind AI",
+  "version": "2.0.0",
+  "included_files": [
+    ".gitignore",
+    "bot.py",
+    "artifacts/classification_baseline_v1.json",
+    "artifacts/runtime_config.json",
+    "artifacts/threshold_statistical_reliability_v1.json",
+    "artifacts/classification_diagnostics_v1.json",
+    "artifacts/classification_probability_v1.json",
+    "questions/metricmind_question_bank_v1.csv",
+    "reports/final_100_question_results_release.json",
+    "reports/final_routing_mismatches_release.csv",
+    "reports/final_100_question_results_release.csv",
+    "reports/final_validation_summary_release.json",
+    "metricmind/validation/evidence.py",
+    "metricmind/validation/__init__.py",
+    "metricmind/core/config.py",
+    "metricmind/core/logging.py",
+    "metricmind/core/exceptions.py",
+    "metricmind/core/schemas.py",
+    "metricmind/llm/client.py",
+    "metricmind/llm/prompts.py",
+    "metricmind/llm/parser.py",
+    "metricmind/diagnostics/classification.py",
+    "metricmind/metrics/classification/engine.py",
+    "metricmind/metrics/classification/report.py",
+    "metricmind/metrics/classification/probability.py",
+    "metricmind/metrics/classification/threshold.py"
+  ],
+  "file_count": 26
+}

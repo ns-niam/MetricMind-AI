@@ -1,24 +1,38 @@
-# Natural Language Processing — Final Project Report
+# MetricMind AI V2 — Release Report
 
-**Project:** MetricMind AI — Classification Evaluation Assistant  
-**Student:** MD Sha Niamatullah
+## Project summary
 
-## Topic and Functionality
-MetricMind AI is a local chatbot for binary and multiclass classification evaluation. It supports precision, recall, specificity, accuracy, F1, F-beta, all binary metrics, and confusion-matrix reports with per-class, macro, micro, and weighted scores.
+MetricMind AI V2 is a local-first assistant for exploring machine-learning experiment artifacts. The application reads bundled JSON evidence, returns deterministic answers for supported evidence-backed questions, and can use a locally hosted Qwen model through Ollama for natural-language interpretation. Conversation data is stored locally in SQLite.
 
-## How the Bot Works
-The local Qwen3.5 model runs through Ollama and extracts the requested metric and user-provided values as JSON. Python validates the extracted inputs and performs every calculation; the language model does not calculate metric values. The `reply(message)` function returns a dictionary containing `type`, `value`, and `text`: it answers supported questions, asks for missing or invalid information, and refuses off-topic requests. Confusion-matrix rows represent actual classes and columns represent predicted classes. The bot uses Python's standard library and the local Ollama API; it does not call a cloud AI service.
+The release also contains reusable Python modules for classification metrics, probability metrics, threshold evaluation, diagnostics, validated LLM request schemas, and evidence rendering. The interactive application (`bot.py`) uses the standard library; the analysis modules require the packages in `requirements.txt`.
 
-## Testing Results
-The supplied `questions.csv` contains 27 test cases: 16 answer, 8 clarify, and 3 refuse. The final recorded test run passed **27/27 (100%)**, using a 1% relative tolerance for numeric answers. Eight additional unseen questions were also tested: five answer cases, two clarification cases, and one refusal case behaved as expected. These functional results were obtained in Colab with the local Ollama model; they do not establish the same speed or RAM use on every laptop.
+## Project structure and setup
 
-## Three Development Errors and Fixes
-1. **Recall phrasing — “What is recall if TP=80 and FN is 10?”** The initial missing-value check did not recognize the wording `FN is 10` and treated the FN value as missing. I expanded the pattern to accept optional words such as “is” and separators such as `=` or `:`.
-2. **Alternative recall phrasing — “Calculate sensitivity from 80 TP cases and 10 FN cases.”** The initial check expected FN before its number, so it missed the `10 FN` word order. I added a pattern that also accepts a number before `FN` or “false negatives”.
-3. **Missing matrix — “Please produce a multiclass classification report.”** The bot needed to ask for the confusion matrix instead of trying to generate a report without the required data. I added a pre-check that returns a `clarify` response requesting a square confusion matrix.
+- `bot.py`: interactive application and artifact-management CLI.
+- `artifacts/`: baseline metrics, runtime configuration, classification diagnostics, probability metrics, and threshold reliability results.
+- `metricmind/`: reusable evaluation, diagnostics, LLM, and validation modules.
+- `questions/`: V2 validation question bank.
+- `reports/`: release question results and validation summaries.
+- `check.py`: entry point for the V2 offline self-tests.
 
-## Conclusion
-MetricMind AI separates language understanding from deterministic calculation. Qwen extracts the intent and supplied values, while Python validates the data and computes the classification metrics.
+Use Python 3.10 or later. Install Ollama and download `qwen3.5:9b-q4_K_M` for model-backed questions. Install `requirements.txt` to use the reusable analysis modules. Run `python bot.py --self-test` for offline checks, `python bot.py --check` to check Ollama and model availability, and `python bot.py` to start the assistant.
 
-**Run:** `python bot.py` (with Ollama and the configured model running).  
-**Test:** `python check.py`.
+## Recorded release validation
+
+The bundled `reports/final_validation_summary_release.json` records:
+
+- 100 questions completed, with no errors, empty results, or timeouts.
+- 100/100 matches with the explicitly defined question-routing policy.
+- 65 deterministic routes and 35 LLM routes.
+- Passing Python compilation, offline self-test, health-check, and artifact-JSON validation indicators.
+
+The routing result measures agreement with the release's stated routing policy; it is not an independent assessment of semantic routing accuracy. The included runtime configuration documents the environment used for the release and does not guarantee identical performance on other hardware.
+
+## Running the checks
+
+```bash
+python check.py
+python bot.py --check
+```
+
+The first command runs local offline tests and does not require Ollama. The second command checks the local Ollama server and configured model.

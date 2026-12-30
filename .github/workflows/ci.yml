@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version:
+          - "3.10"
+          - "3.13"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install analysis dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Compile Python sources
+        run: python -m compileall -q bot.py check.py metricmind
+
+      - name: Run offline checks
+        run: python check.py
+
+      - name: Smoke-test metric modules
+        run: |
+          python - <<'PY'
+          from metricmind.core.schemas import MetricRequest
+          from metricmind.diagnostics.classification import ClassificationDiagnosticsEngine
+          from metricmind.metrics.classification.engine import ClassificationEngine
+          from metricmind.metrics.classification.probability import ProbabilityEvaluationEngine
+          from metricmind.metrics.classification.report import generate_classification_report
+          from metricmind.metrics.classification.threshold import ThresholdEvaluationEngine
+          from metricmind.validation.evidence import EvidenceExtractor, NumericalValidator
+
+          y_true = [0, 0, 1, 1]
+          y_pred = [0, 1, 1, 1]
+          probabilities = [[0.9, 0.1], [0.6, 0.4], [0.2, 0.8], [0.1, 0.9]]
+
+          request = MetricRequest(task_type="classification", intent="calculate")
+          assert request.metrics == []
+
+          classification = ClassificationEngine().evaluate(
+              y_true,
+              y_pred,
+              metrics=["accuracy", "precision", "recall", "f1"],
+              averaging="binary",
+          )
+          assert classification["metrics"]["accuracy"] == 0.75
+          assert generate_classification_report(y_true, y_pred)["accuracy"] == 0.75
+          assert ClassificationDiagnosticsEngine().evaluate(
+              y_true, y_pred
+          )["overall_metrics"]["accuracy"] == 0.75
+
+          probability = ProbabilityEvaluationEngine().evaluate(
+              y_true,
+              probabilities,
+              metrics=["roc_auc"],
+          )
+          assert probability["metrics"]["roc_auc"] == 1.0
+
+          threshold = ThresholdEvaluationEngine().evaluate_threshold(
+              y_true,
+              [row[1] for row in probabilities],
+          )
+          assert threshold["metrics"]["accuracy"] == 1.0
+
+          evidence = EvidenceExtractor("artifacts").classification_diagnostics()
+          assert NumericalValidator().validate_confusion_matrix(evidence)["passed"]
+          PY

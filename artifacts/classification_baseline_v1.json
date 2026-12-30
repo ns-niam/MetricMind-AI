@@ -1,0 +1,31 @@
+{
+    "experiment": "classification_baseline_v1",
+    "timestamp": "2026-12-30T20:08:01.338789+00:00",
+    "dataset": "sklearn_breast_cancer",
+    "model": "StandardScaler + LogisticRegression",
+    "random_state": 42,
+    "test_size": 0.2,
+    "sample_count": 114,
+    "metrics": {
+        "accuracy": 0.9824561403508771,
+        "balanced_accuracy": 0.9811507936507937,
+        "precision": 0.9824561403508771,
+        "recall": 0.9824561403508771,
+        "f1": 0.9824561403508771,
+        "specificity": 0.9798454469507101,
+        "mcc": 0.9623015873015873,
+        "cohen_kappa": 0.9623015873015873
+    },
+    "confusion_matrix": [
+        [
+            41,
+            1
+        ],
+        [
+            1,
+            71
+        ]
+    ],
+    "reference_validation": "passed",
+    "edge_case_tests": "5/5"
+}

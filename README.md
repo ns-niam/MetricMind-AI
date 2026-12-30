@@ -1,279 +1,325 @@
-# MetricMind AI
-### Local AI-Powered Classification Evaluation Assistant
+# MetricMind AI V2
 
-MetricMind AI is a local AI-powered chatbot that helps users evaluate machine learning classification results through natural-language questions. It uses a locally running Qwen model to understand user requests and extract relevant numerical inputs, while Python performs the actual mathematical calculations.
+MetricMind AI is a local-first assistant for exploring machine-learning experiment results. It answers supported questions from bundled JSON artifacts, uses a local Ollama model for natural-language interpretation, and provides reusable Python modules for classification evaluation.
 
-The project combines natural-language understanding with deterministic metric computation to provide accurate, transparent, and reproducible classification evaluation results without relying on cloud AI services.
+The interactive application in `bot.py` uses Python's standard library. The separate `metricmind/` modules provide evaluation and diagnostics functionality and use the optional packages listed in `requirements.txt`.
 
----
+## Features
 
-## Project Overview
+- Answers supported questions using bundled experiment evidence.
+- Uses Ollama and Qwen locally by default; no cloud AI API is configured.
+- Lists, searches, inspects, compares, and summarizes JSON artifacts.
+- Produces deterministic artifact reports and CSV exports.
+- Stores conversation sessions in a local SQLite database.
+- Provides reusable classification, probability, threshold, and diagnostics engines.
+- Redacts sensitive artifact fields from model context by default.
+- Includes offline self-tests and checks for the bundled V2 question-bank results.
 
-Evaluating machine learning classification models often requires calculating multiple performance metrics, including precision, recall, specificity, accuracy, and F1-score.
-
-MetricMind AI simplifies this process by allowing users to ask questions in natural language instead of manually applying mathematical formulas.
-
-For example, users can ask:
-
-- "Calculate precision if TP is 80 and FP is 20."
-- "What is the recall when TP equals 90 and FN equals 10?"
-- "Calculate the F1-score using precision 0.85 and recall 0.90."
-- "Generate a classification report from this confusion matrix."
-
-The local language model interprets the question, extracts the required information, and passes structured data to Python. Python validates the inputs and calculates the final numerical result.
-
-## Key Features
-
-- **Natural Language Understanding:** Accepts different natural-language formulations of classification metric questions.
-- **Local AI Inference:** Uses Qwen3.5 through Ollama without cloud AI APIs.
-- **Deterministic Calculations:** All metric calculations are performed using Python rather than relying on the language model to calculate numerical results.
-- **Binary Classification Metrics:** Supports precision, recall, specificity, accuracy, F1-score, and F-beta score.
-- **Confusion Matrix Analysis:** Generates classification evaluation results from confusion matrices.
-- **Multiclass Evaluation:** Supports per-class, macro, micro, and weighted evaluation metrics.
-- **Input Validation:** Handles missing, invalid, and incomplete inputs.
-- **Clarification Handling:** Requests additional information when a question does not contain enough data.
-- **Out-of-Scope Detection:** Refuses unrelated questions.
-- **Automated Testing:** Includes a CSV-based test runner with numerical tolerance checking.
-
-## System Architecture
-
-MetricMind AI follows a simple three-stage processing pipeline:
-
-```text
-             User Question
-                   |
-                   v
-       Local Qwen3.5 Model
-              (Ollama)
-                   |
-                   v
-       Structured JSON Extraction
-                   |
-                   v
-        Python Input Validation
-                   |
-                   v
-       Deterministic Calculation
-                   |
-                   v
-          Response Generation
-                   |
-                   v
-             User Output
-```
-
-### How It Works
-
-1. The user submits a natural-language question.
-2. The locally running Qwen model identifies the requested evaluation task and extracts relevant numerical values.
-3. The model returns structured JSON containing the task and extracted inputs.
-4. Python validates the extracted information.
-5. Python performs the mathematical calculations using predefined formulas.
-6. The chatbot returns an answer, asks for clarification, or refuses an unrelated request.
-
-**Important:** The language model is responsible for understanding the question and extracting information. Python is responsible for numerical calculations.
-
-## Technology Stack
-
-| Component | Technology |
-|---|---|
-| Programming Language | Python |
-| Local AI Runtime | Ollama |
-| Language Model | Qwen3.5 9B |
-| Data Format | JSON |
-| Test Dataset | CSV |
-| Testing | Custom Python Test Runner |
-
-The implementation uses Python's standard library and does not require third-party Python packages.
-
-## Project Structure
+## Project structure
 
 ```text
 MetricMind-AI/
-│
+├── .github/workflows/ci.yml
+├── artifacts/
+│   ├── classification_baseline_v1.json
+│   ├── classification_diagnostics_v1.json
+│   ├── classification_probability_v1.json
+│   ├── runtime_config.json
+│   └── threshold_statistical_reliability_v1.json
+├── metricmind/
+│   ├── core/
+│   ├── diagnostics/
+│   ├── llm/
+│   ├── metrics/classification/
+│   └── validation/
+├── questions/
+│   └── metricmind_question_bank_v1.csv
+├── reports/
+│   ├── final_100_question_results_release.csv
+│   ├── final_100_question_results_release.json
+│   ├── final_routing_mismatches_release.csv
+│   └── final_validation_summary_release.json
 ├── bot.py
 ├── check.py
 ├── questions.csv
-├── REPORT.md
-└── README.md
+├── RELEASE_MANIFEST.json
+└── requirements.txt
 ```
 
-| File | Description |
+### Main files and directories
+
+| Path | Purpose |
 |---|---|
-| `bot.py` | Main chatbot implementation, input validation, and metric calculations. |
-| `check.py` | Automated test runner for evaluating chatbot responses. |
-| `questions.csv` | Test questions with expected response types and numerical values. |
-| `REPORT.md` | Academic project report and testing summary. |
-| `README.md` | Project documentation. |
+| `bot.py` | Interactive assistant, Ollama client, artifact tools, and command-line interface. |
+| `check.py` | Offline self-tests and consistency checks for the V2 release question bank and results. |
+| `artifacts/` | Bundled baseline, classification diagnostics, probability, threshold, and runtime JSON data. |
+| `metricmind/metrics/classification/` | Classification metrics, probability metrics, threshold evaluation, and report generation. |
+| `metricmind/diagnostics/` | Classification error and prediction-confidence diagnostics. |
+| `metricmind/llm/` | Ollama client, prompts, and structured intent parsing. |
+| `metricmind/validation/` | Artifact evidence extraction, numerical checks, and verified answer rendering. |
+| `questions/metricmind_question_bank_v1.csv` | The 100-question V2 release question bank. |
+| `reports/` | Recorded question-level and summary validation results. |
+| `questions.csv` | A separate 27-case question set from the earlier version. |
+| `RELEASE_MANIFEST.json` | File manifest for the uploaded V2 release. |
+| `requirements.txt` | Dependencies for the reusable `metricmind/` modules. |
 
-## Installation and Setup
+## Requirements
 
-### Prerequisites
+- Python 3.10 or later.
+- Ollama for interactive model-backed questions.
+- The configured Ollama model: `qwen3.5:9b-q4_K_M`.
 
-Before running MetricMind AI, make sure you have:
+The 9B model's memory and speed requirements depend on the computer. The runtime metadata bundled with this release records a Colab environment with Python 3.13.18 and a Tesla T4; that does not guarantee similar performance on a local machine or Codespace.
 
-- Python 3.9 or later.
-- Ollama installed.
-- The required Qwen model downloaded locally.
-- Sufficient available system memory to run the model.
+The main `bot.py` application does not require packages from `requirements.txt`. Install those packages only when using the reusable `metricmind/` evaluation and diagnostics modules.
 
-### Step 1: Clone the Repository
+### Evaluation modules
+
+The classification engine supports accuracy, balanced accuracy, precision, recall, F1, F-beta, specificity, Matthews correlation coefficient, and Cohen's Kappa. The probability engine supports ROC-AUC, PR-AUC, log loss, Brier score, and expected calibration error. The threshold engine evaluates binary decision thresholds, optimizes thresholds against F1, balanced accuracy, Youden's J, or MCC, and can calculate bootstrap confidence intervals.
+
+The engines accept true labels and predictions or probabilities as Python sequences:
+
+```python
+from metricmind.metrics.classification.engine import ClassificationEngine
+
+result = ClassificationEngine().evaluate(
+    y_true=[0, 0, 1, 1],
+    y_pred=[0, 1, 1, 1],
+    metrics=["accuracy", "precision", "recall", "f1"],
+    averaging="binary",
+)
+print(result["metrics"])
+```
+
+## Installation and setup
+
+### 1. Get the project
+
+If you already have the repository open, change to its root directory:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MetricMind-AI.git
+cd /workspaces/MetricMind-AI
+```
+
+Otherwise, clone it and enter the project directory:
+
+```bash
+git clone https://github.com/ns-niam/MetricMind-AI.git
 cd MetricMind-AI
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username and adjust the repository name if necessary.
+### 2. Create a Python environment
 
-### Step 2: Install Ollama
+Linux and macOS:
 
-Download and install Ollama:
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
 
-https://ollama.com/download
+Windows PowerShell:
 
-### Step 3: Download the Model
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+```
 
-Open a terminal and run:
+Install the optional analysis-module dependencies if you plan to use those modules:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 3. Install and start Ollama
+
+Install Ollama using the [official download page](https://ollama.com/download). On Linux, the official installer can also be run with:
+
+```bash
+curl -fsSL https://ollama.com/install.sh | sh
+```
+
+Verify that the command is installed:
+
+```bash
+ollama --version
+```
+
+Start the Ollama service. If it does not start automatically, run this in a dedicated terminal and leave it running:
+
+```bash
+ollama serve
+```
+
+In another terminal, download the configured model and confirm that it is available:
 
 ```bash
 ollama pull qwen3.5:9b-q4_K_M
-```
-
-### Step 4: Verify the Model
-
-```bash
 ollama list
 ```
 
-Make sure the required Qwen model appears in the installed model list.
+### 4. Check and run MetricMind
 
-### Step 5: Run the Chatbot
-
-Start Ollama and execute:
+From the project root:
 
 ```bash
+python bot.py --check
 python bot.py
 ```
 
-The chatbot will use the locally available model through Ollama.
+The health check succeeds only when Ollama is reachable and the configured model is installed. The interactive assistant exits with an error if either is unavailable.
 
-## Running Tests
+## Using the assistant
 
-MetricMind AI includes a CSV-based testing system.
+When the app is running, type a question or enter a slash command. Type `/help` to see the command help and `/helpme` for example questions. Exit with `/exit`, `/quit`, or Ctrl+C.
 
-To execute the test suite:
+| Command | Purpose |
+|---|---|
+| `/help` | Show command usage and examples. |
+| `/status` | Show application, Ollama, model, and artifact status. |
+| `/doctor` | Check local environment and artifact health. |
+| `/artifacts` | List experiment JSON artifacts. |
+| `/inspect FILE.json` | Inspect one artifact. |
+| `/summary FILE.json` | Summarize an artifact and its numeric values. |
+| `/search TEXT` | Search artifact names and JSON contents. |
+| `/find TEXT` | Search artifact filenames. |
+| `/compare FIRST.json SECOND.json` | Compare numeric values from two artifacts. |
+| `/metrics FILE.json` | Extract numeric metrics from an artifact. |
+| `/report FILE.json` | Generate a text report and save it under `reports/`. |
+| `/metriccsv FILE.json` | Export numeric metrics to CSV. |
+| `/session activate ID`, `/session rename ID TITLE`, `/session delete ID` | Manage saved sessions. |
+| `/new [TITLE]` | Create and activate a session. |
+| `/sessions [LIMIT]` | List saved sessions. |
+| `/history [LIMIT]` | Show recent messages in the active session. |
+| `/grep TEXT` | Search messages in the active session. |
+| `/export [SESSION_ID]` | Export the current or selected session as JSON. |
+| `/clear` | Start a new empty session and keep prior saved sessions. |
+| `/refresh` | Rebuild the artifact index. |
+| `/model` | Show the configured model or inspect model metadata. |
+| `/settings` | Show active runtime settings. |
+| `/version` | Show application and Ollama version information. |
+| `/helpme` | Show example questions. |
+| `/exit` | End the interactive session. |
+
+## Command-line examples
+
+Show all CLI options:
+
+```bash
+python bot.py --help
+```
+
+Run one question, list artifacts, or inspect a particular artifact:
+
+```bash
+python bot.py --ask "Explain the confusion matrix."
+python bot.py --list-artifacts
+python bot.py --inspect classification_diagnostics_v1.json
+```
+
+Compare artifacts or export a metric table:
+
+```bash
+python bot.py --compare classification_baseline_v1.json classification_diagnostics_v1.json
+python bot.py --metric-csv classification_probability_v1.json
+```
+
+`--ask` can return a bundled evidence-based answer without Ollama when the question matches a supported deterministic route. Other questions require the local Ollama service and model.
+
+## Configuration
+
+The CLI options can override the default project and Ollama settings:
+
+| Option | Environment variable | Default |
+|---|---|---|
+| `--project-root` | `METRICMIND_ROOT` | Directory containing `bot.py`. |
+| `--ollama-host` | `OLLAMA_HOST` | `http://127.0.0.1:11434`. |
+| `--model` | `OLLAMA_MODEL` | `qwen3.5:9b-q4_K_M`. |
+| `--timeout` | `METRICMIND_TIMEOUT` | `300` seconds. |
+
+For example, use a different model or Ollama endpoint with:
+
+```bash
+python bot.py --ollama-host http://127.0.0.1:11434 --model qwen3.5:9b-q4_K_M
+```
+
+The app uses the directory containing `bot.py` as the default project root even when launched from another working directory. Set `--project-root` or `METRICMIND_ROOT` when using artifacts stored elsewhere.
+
+## Checks and validation
+
+Run the project's offline checks:
 
 ```bash
 python check.py
 ```
 
-The test runner:
+This runs the 11 built-in offline self-tests and checks that the 100 V2 questions align with their recorded release results. It does not make new Ollama requests or rerun the 100 questions.
 
-1. Loads test cases from `questions.csv`.
-2. Sends each question to the chatbot.
-3. Compares the actual response type with the expected type.
-4. Checks numerical answers using a 1% relative tolerance.
-5. Displays individual PASS or FAIL results.
-6. Prints the final testing summary.
+GitHub Actions runs the same checks on pushes and pull requests targeting `main`, on Python 3.10 and 3.13. The workflow also installs the optional analysis dependencies and smoke-tests the metric modules. Ollama is not needed for CI.
 
-### Test Dataset
+There is no deployment job because this is a local command-line application and no deployment target is configured.
 
-The current test dataset contains 27 test cases:
+Run only the built-in self-tests:
 
-| Expected Response | Number of Cases |
-|---|---:|
-| Answer | 16 |
-| Clarify | 8 |
-| Refuse | 3 |
-| **Total** | **27** |
-
-Latest recorded test result: **27/27 passed (100%)**.
-
-Additional manual testing included eight unseen questions and three edge cases, which also passed in the tested environment.
-
-These results describe the tested environment and do not guarantee identical performance on every computer.
-
-## Response Format
-
-The chatbot returns a Python dictionary with three keys:
-
-```python
-{
-    "type": "answer",
-    "value": 0.8,
-    "text": "The calculated precision is 0.80."
-}
+```bash
+python bot.py --self-test
 ```
 
-The response type can be:
+Check Ollama and model availability:
 
-| Type | Meaning |
-|---|---|
-| `answer` | A valid calculation result is available. |
-| `clarify` | Additional or corrected input is required. |
-| `refuse` | The question is outside the chatbot's supported scope. |
+```bash
+python bot.py --check
+```
 
-For clarification and refusal responses, the numerical `value` is `None`.
+Compile the Python sources:
 
-## Supported Evaluation Metrics
+```bash
+python -m compileall -q bot.py check.py metricmind
+```
 
-### Binary Classification
+The release report records 100 completed questions, zero execution errors/timeouts, and 100/100 agreement with the defined routing policy. This is agreement with the stated policy, not an independent measurement of semantic accuracy.
 
-MetricMind AI supports:
+## Data, logs, and privacy
 
-- Precision
-- Recall (Sensitivity)
-- Specificity
-- Accuracy
-- F1-score
-- F-beta score
+- Experiment input is read from JSON files in `artifacts/`.
+- The default Ollama endpoint is local. If configured to use another endpoint, questions and selected artifact context are sent to that endpoint.
+- Conversation sessions are stored in `logs/metricmind_sessions.sqlite3`.
+- Application logs are written to `logs/bot.log`.
+- Session and metric exports are stored under `exports/`; generated text reports are stored under `reports/`.
+- Sensitive artifact fields are redacted from model context by default. Do not disable redaction for untrusted or sensitive datasets.
 
-### Multiclass Classification
+The project does not include the trained model itself. Ollama downloads and manages that model separately.
 
-The chatbot also supports:
+## Troubleshooting
 
-- Per-class evaluation metrics
-- Macro average
-- Micro average
-- Weighted average
-- Confusion matrix-based classification reports
+### `ollama: command not found`
 
-## Design Principles
+Ollama is not installed or is not on `PATH`. Install it from the [official download page](https://ollama.com/download), then run `ollama --version`.
 
-The project follows several important principles:
+### `Ollama server is unavailable` or connection refused
 
-**Local-First Processing:** AI inference runs locally through Ollama instead of depending on external cloud AI services.
+Start Ollama with `ollama serve` and leave that terminal open. In another terminal, run `python bot.py --check`.
 
-**Separation of Responsibilities:** Natural-language understanding and mathematical computation are handled by separate components.
+### Configured model is unavailable
 
-**Deterministic Numerical Results:** Python performs calculations using explicit formulas to reduce numerical inconsistency.
+Download the exact configured model and check it with `ollama list`:
 
-**Input Validation:** Invalid, incomplete, or unsupported inputs are handled before calculation.
+```bash
+ollama pull qwen3.5:9b-q4_K_M
+ollama list
+```
 
-**Testability:** A separate test runner makes it possible to evaluate the chatbot against predefined test cases.
+### Model is too slow or runs out of memory
 
-## Limitations
+The Qwen 9B model may exceed the available memory or compute resources, especially in a Codespace. Use a machine with more resources or configure a smaller Ollama model with `--model` or `OLLAMA_MODEL`.
 
-- The chatbot requires Ollama and the configured local model to be available.
-- Model inference speed and memory requirements depend on the host computer.
-- The chatbot supports classification evaluation tasks rather than general-purpose conversations.
-- Natural-language interpretation can still be affected by ambiguous or unusually phrased questions.
-- Numerical results depend on correctly extracted and validated input values.
+### Missing package when importing a `metricmind/` module
 
-## Academic Project
+Activate the project's virtual environment and install the optional dependencies:
 
-**Course:** Introduction to Natural Language Processing (NLP)
-
-**Project Name:** MetricMind AI — Classification Evaluation Assistant
-
-**Student:** MD Sha Niamatullah
-
-This project demonstrates how a locally deployed language model can interpret natural-language requests while conventional Python code performs reliable mathematical operations.
-
----
+```bash
+python -m pip install -r requirements.txt
+```
 
 ## License
 
-This project was developed for educational and academic purposes.
-
+This project is distributed under the MIT License. See [LICENSE](./LICENSE).

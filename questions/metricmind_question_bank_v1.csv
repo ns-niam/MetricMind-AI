@@ -1,0 +1,101 @@
+﻿question_id,category,question,expected_route,expected_source
+Q001,Classification Diagnostics,Explain the confusion matrix.,DETERMINISTIC,classification_diagnostics_v1.json
+Q002,Classification Diagnostics,What is the true positive count?,DETERMINISTIC,classification_diagnostics_v1.json
+Q003,Classification Diagnostics,What is the true negative count?,DETERMINISTIC,classification_diagnostics_v1.json
+Q004,Classification Diagnostics,What is the false positive count?,DETERMINISTIC,classification_diagnostics_v1.json
+Q005,Classification Diagnostics,What is the false negative count?,DETERMINISTIC,classification_diagnostics_v1.json
+Q006,Classification Diagnostics,What is the classification accuracy?,DETERMINISTIC,classification_diagnostics_v1.json
+Q007,Classification Diagnostics,How many samples were classified correctly?,DETERMINISTIC,classification_diagnostics_v1.json
+Q008,Classification Diagnostics,How many samples were misclassified?,DETERMINISTIC,classification_diagnostics_v1.json
+Q009,Classification Diagnostics,What is the classification error rate?,DETERMINISTIC,classification_diagnostics_v1.json
+Q010,Classification Diagnostics,Show the misclassified sample IDs.,DETERMINISTIC,classification_diagnostics_v1.json
+Q011,Classification Diagnostics,What was the actual class of sample 16?,DETERMINISTIC,classification_diagnostics_v1.json
+Q012,Classification Diagnostics,What was the predicted class of sample 16?,DETERMINISTIC,classification_diagnostics_v1.json
+Q013,Classification Diagnostics,What was the confidence of sample 16?,DETERMINISTIC,classification_diagnostics_v1.json
+Q014,Classification Diagnostics,What was the actual class of sample 53?,DETERMINISTIC,classification_diagnostics_v1.json
+Q015,Classification Diagnostics,What was the predicted class of sample 53?,DETERMINISTIC,classification_diagnostics_v1.json
+Q016,Classification Diagnostics,What was the confidence of sample 53?,DETERMINISTIC,classification_diagnostics_v1.json
+Q017,Classification Diagnostics,Explain precision for class 0.,DETERMINISTIC,classification_diagnostics_v1.json
+Q018,Classification Diagnostics,Explain recall for class 1.,DETERMINISTIC,classification_diagnostics_v1.json
+Q019,Classification Diagnostics,What is the macro F1-score?,DETERMINISTIC,classification_diagnostics_v1.json
+Q020,Classification Diagnostics,What is the balanced accuracy?,DETERMINISTIC,classification_diagnostics_v1.json
+Q021,Classification Diagnostics,What is the Matthews correlation coefficient?,DETERMINISTIC,classification_diagnostics_v1.json
+Q022,Classification Diagnostics,What is Cohen's Kappa?,DETERMINISTIC,classification_diagnostics_v1.json
+Q023,Classification Diagnostics,Explain the classification report.,DETERMINISTIC,classification_diagnostics_v1.json
+Q024,Classification Diagnostics,Compare correct and incorrect prediction confidence.,DETERMINISTIC,classification_diagnostics_v1.json
+Q025,Classification Diagnostics,What is the mean prediction confidence?,DETERMINISTIC,classification_diagnostics_v1.json
+Q026,Probability Metrics,What is the ROC-AUC score?,DETERMINISTIC,classification_probability_v1.json
+Q027,Probability Metrics,What is the PR-AUC score?,DETERMINISTIC,classification_probability_v1.json
+Q028,Probability Metrics,What is the log loss?,DETERMINISTIC,classification_probability_v1.json
+Q029,Probability Metrics,What is the Brier score?,DETERMINISTIC,classification_probability_v1.json
+Q030,Probability Metrics,What is the Expected Calibration Error?,DETERMINISTIC,classification_probability_v1.json
+Q031,Probability Metrics,Explain ROC-AUC.,DETERMINISTIC,classification_probability_v1.json
+Q032,Probability Metrics,Explain PR-AUC.,DETERMINISTIC,classification_probability_v1.json
+Q033,Probability Metrics,What does a low log loss indicate?,DETERMINISTIC,classification_probability_v1.json
+Q034,Probability Metrics,What does the Brier score measure?,DETERMINISTIC,classification_probability_v1.json
+Q035,Probability Metrics,What does ECE measure?,DETERMINISTIC,classification_probability_v1.json
+Q036,Probability Metrics,Compare ROC-AUC and PR-AUC.,DETERMINISTIC,classification_probability_v1.json
+Q037,Probability Metrics,Are the predicted probabilities well calibrated?,DETERMINISTIC,classification_probability_v1.json
+Q038,Probability Metrics,Which probability metric evaluates ranking?,DETERMINISTIC,classification_probability_v1.json
+Q039,Probability Metrics,Which metrics evaluate probability quality?,DETERMINISTIC,classification_probability_v1.json
+Q040,Probability Metrics,How many samples were used for probability evaluation?,DETERMINISTIC,classification_probability_v1.json
+Q041,Probability Metrics,Why is ROC-AUC useful?,LLM,classification_probability_v1.json
+Q042,Probability Metrics,Why is PR-AUC useful?,LLM,classification_probability_v1.json
+Q043,Probability Metrics,What is probability calibration?,DETERMINISTIC,classification_probability_v1.json
+Q044,Probability Metrics,Explain the difference between accuracy and ROC-AUC.,LLM,classification_probability_v1.json
+Q045,Probability Metrics,Summarize all probability metrics.,DETERMINISTIC,classification_probability_v1.json
+Q046,Threshold Optimization,What is the default classification threshold?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q047,Threshold Optimization,What is the optimized threshold?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q048,Threshold Optimization,Which threshold maximizes F1-score?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q049,Threshold Optimization,Which threshold maximizes balanced accuracy?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q050,Threshold Optimization,What is the Youden J statistic?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q051,Threshold Optimization,What is the optimized MCC?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q052,Threshold Optimization,Compare default and optimized thresholds.,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q053,Threshold Optimization,What happens when the classification threshold decreases?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q054,Threshold Optimization,How does threshold affect precision?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q055,Threshold Optimization,How does threshold affect recall?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q056,Threshold Optimization,Explain the ROC curve.,LLM,threshold_statistical_reliability_v1.json
+Q057,Threshold Optimization,Explain the precision-recall curve.,LLM,threshold_statistical_reliability_v1.json
+Q058,Threshold Optimization,What are bootstrap confidence intervals?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q059,Threshold Optimization,What is the 95% confidence interval for accuracy?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q060,Threshold Optimization,What is the 95% confidence interval for ROC-AUC?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q061,Statistical Reliability,Explain statistical reliability in model evaluation.,LLM,threshold_statistical_reliability_v1.json
+Q062,Statistical Reliability,Why do we use bootstrap sampling?,LLM,threshold_statistical_reliability_v1.json
+Q063,Statistical Reliability,What does a confidence interval represent?,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q064,Statistical Reliability,Interpret the accuracy confidence interval.,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q065,Statistical Reliability,Interpret the precision confidence interval.,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q066,Statistical Reliability,Interpret the recall confidence interval.,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q067,Statistical Reliability,Interpret the specificity confidence interval.,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q068,Statistical Reliability,Interpret the F1 confidence interval.,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q069,Statistical Reliability,Interpret the ROC-AUC confidence interval.,DETERMINISTIC,threshold_statistical_reliability_v1.json
+Q070,Statistical Reliability,Why is uncertainty estimation important?,LLM,threshold_statistical_reliability_v1.json
+Q071,Model Evaluation,What is classification?,LLM,General knowledge
+Q072,Model Evaluation,What is binary classification?,LLM,General knowledge
+Q073,Model Evaluation,What is a classification baseline?,LLM,General knowledge
+Q074,Model Evaluation,What is Logistic Regression?,LLM,General knowledge
+Q075,Model Evaluation,Why is feature scaling important?,LLM,General knowledge
+Q076,Model Evaluation,What is StandardScaler?,LLM,General knowledge
+Q077,Model Evaluation,What is overfitting?,LLM,General knowledge
+Q078,Model Evaluation,What is underfitting?,LLM,General knowledge
+Q079,Model Evaluation,What is a training dataset?,LLM,General knowledge
+Q080,Model Evaluation,What is a test dataset?,LLM,General knowledge
+Q081,Model Evaluation,Why do we use stratified splitting?,LLM,General knowledge
+Q082,Model Evaluation,What is a random seed?,LLM,General knowledge
+Q083,Model Evaluation,What is reproducibility?,LLM,General knowledge
+Q084,Model Evaluation,What is a model evaluation metric?,LLM,General knowledge
+Q085,Model Evaluation,Why should multiple metrics be evaluated?,LLM,General knowledge
+Q086,Metric Interpretation,Explain precision with an example.,LLM,General knowledge
+Q087,Metric Interpretation,Explain recall with an example.,LLM,General knowledge
+Q088,Metric Interpretation,Explain specificity.,LLM,General knowledge
+Q089,Metric Interpretation,Explain F1-score.,LLM,General knowledge
+Q090,Metric Interpretation,What is the difference between micro and macro averaging?,LLM,General knowledge
+Q091,Metric Interpretation,What is weighted F1-score?,LLM,General knowledge
+Q092,Metric Interpretation,What is a confusion matrix used for?,LLM,General knowledge
+Q093,Metric Interpretation,What is a false positive?,DETERMINISTIC,General knowledge
+Q094,Metric Interpretation,What is a false negative?,DETERMINISTIC,General knowledge
+Q095,Metric Interpretation,When is recall more important than precision?,LLM,General knowledge
+Q096,Metric Interpretation,When is precision more important than recall?,LLM,General knowledge
+Q097,Metric Interpretation,Why can accuracy be misleading?,LLM,General knowledge
+Q098,Metric Interpretation,What is class imbalance?,LLM,General knowledge
+Q099,Metric Interpretation,What is prediction confidence?,DETERMINISTIC,General knowledge
+Q100,Metric Interpretation,What is prediction entropy?,LLM,General knowledge

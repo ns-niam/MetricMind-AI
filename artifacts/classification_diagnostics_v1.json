@@ -1,0 +1,309 @@
+{
+  "project": "MetricMind AI V2",
+  "module": "Classification Diagnostics and Error Analysis",
+  "created_at": "2026-12-30T20:16:33.518587+00:00",
+  "model": "StandardScaler + LogisticRegression",
+  "dataset": "Breast Cancer Wisconsin",
+  "diagnostics": {
+    "dataset_summary": {
+      "samples": 114,
+      "classes": [
+        0,
+        1
+      ],
+      "correct_predictions": 112,
+      "incorrect_predictions": 2
+    },
+    "overall_metrics": {
+      "accuracy": 0.9824561403508771,
+      "balanced_accuracy": 0.9811507936507937,
+      "mcc": 0.9623015873015873
+    },
+    "confusion_matrix": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ],
+    "class_diagnostics": [
+      {
+        "class": 0,
+        "precision": 0.9761904761904762,
+        "recall": 0.9761904761904762,
+        "f1": 0.9761904761904762,
+        "specificity": 0.9861111111111112,
+        "support": 42,
+        "true_positive": 41,
+        "false_positive": 1,
+        "false_negative": 1,
+        "true_negative": 71
+      },
+      {
+        "class": 1,
+        "precision": 0.9861111111111112,
+        "recall": 0.9861111111111112,
+        "f1": 0.9861111111111112,
+        "specificity": 0.9761904761904762,
+        "support": 72,
+        "true_positive": 71,
+        "false_positive": 1,
+        "false_negative": 1,
+        "true_negative": 41
+      }
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9761904761904762,
+        "recall": 0.9761904761904762,
+        "f1-score": 0.9761904761904762,
+        "support": 42.0
+      },
+      "1": {
+        "precision": 0.9861111111111112,
+        "recall": 0.9861111111111112,
+        "f1-score": 0.9861111111111112,
+        "support": 72.0
+      },
+      "accuracy": 0.9824561403508771,
+      "macro avg": {
+        "precision": 0.9811507936507937,
+        "recall": 0.9811507936507937,
+        "f1-score": 0.9811507936507937,
+        "support": 114.0
+      },
+      "weighted avg": {
+        "precision": 0.9824561403508771,
+        "recall": 0.9824561403508771,
+        "f1-score": 0.9824561403508771,
+        "support": 114.0
+      }
+    },
+    "error_diagnostics": {
+      "total_errors": 2,
+      "correct_predictions": 112,
+      "overall_error_rate": 0.017543859649122806,
+      "class_error_rates": [
+        {
+          "class": 0,
+          "errors": 1,
+          "support": 42,
+          "error_rate": 0.023809523809523808
+        },
+        {
+          "class": 1,
+          "errors": 1,
+          "support": 72,
+          "error_rate": 0.013888888888888888
+        }
+      ],
+      "most_common_confusion_patterns": [
+        {
+          "actual_class": "1",
+          "predicted_class": "0",
+          "count": 1
+        },
+        {
+          "actual_class": "0",
+          "predicted_class": "1",
+          "count": 1
+        }
+      ]
+    },
+    "probability_diagnostics": {
+      "mean_confidence": 0.9553821719270419,
+      "median_confidence": 0.9990024445276183,
+      "mean_prediction_margin": 0.910764343854084,
+      "mean_normalized_entropy": 0.15925194227946168,
+      "low_confidence_count": 6,
+      "uncertain_prediction_count": 11,
+      "correct_mean_confidence": 0.9586669759606822,
+      "incorrect_mean_confidence": 0.771433146043196,
+      "confidence_threshold": 0.7,
+      "uncertainty_threshold": 0.6
+    },
+    "misclassified_samples": [
+      {
+        "index": 16,
+        "sample_id": 16,
+        "actual_class": 1,
+        "predicted_class": 0,
+        "prediction_confidence": 0.6341381443270038,
+        "prediction_margin": 0.2682762886540076,
+        "normalized_entropy": 0.9474416408055214,
+        "class_probabilities": {
+          "0": 0.6341381443270038,
+          "1": 0.3658618556729962
+        }
+      },
+      {
+        "index": 53,
+        "sample_id": 53,
+        "actual_class": 0,
+        "predicted_class": 1,
+        "prediction_confidence": 0.9087281477593883,
+        "prediction_margin": 0.8174562955187765,
+        "normalized_entropy": 0.4407009067445408,
+        "class_probabilities": {
+          "0": 0.09127185224061174,
+          "1": 0.9087281477593883
+        }
+      }
+    ],
+    "feature_importance": [
+      {
+        "feature": "feature_21",
+        "importance": -1.2550880416901287,
+        "absolute_importance": 1.2550880416901287
+      },
+      {
+        "feature": "feature_10",
+        "importance": -1.0829653362483982,
+        "absolute_importance": 1.0829653362483982
+      },
+      {
+        "feature": "feature_27",
+        "importance": -0.9536863642145667,
+        "absolute_importance": 0.9536863642145667
+      },
+      {
+        "feature": "feature_23",
+        "importance": -0.947755902762159,
+        "absolute_importance": 0.947755902762159
+      },
+      {
+        "feature": "feature_20",
+        "importance": -0.9476161496027721,
+        "absolute_importance": 0.9476161496027721
+      },
+      {
+        "feature": "feature_28",
+        "importance": -0.9391814052053175,
+        "absolute_importance": 0.9391814052053175
+      },
+      {
+        "feature": "feature_13",
+        "importance": -0.9291040183411327,
+        "absolute_importance": 0.9291040183411327
+      },
+      {
+        "feature": "feature_26",
+        "importance": -0.8231506462671385,
+        "absolute_importance": 0.8231506462671385
+      },
+      {
+        "feature": "feature_22",
+        "importance": -0.7632200724438888,
+        "absolute_importance": 0.7632200724438888
+      },
+      {
+        "feature": "feature_24",
+        "importance": -0.7466248092149416,
+        "absolute_importance": 0.7466248092149416
+      },
+      {
+        "feature": "feature_7",
+        "importance": -0.7041564891955344,
+        "absolute_importance": 0.7041564891955344
+      },
+      {
+        "feature": "feature_5",
+        "importance": 0.6483415872660604,
+        "absolute_importance": 0.6483415872660604
+      },
+      {
+        "feature": "feature_15",
+        "importance": 0.647226557630868,
+        "absolute_importance": 0.647226557630868
+      },
+      {
+        "feature": "feature_6",
+        "importance": -0.6021029069732797,
+        "absolute_importance": 0.6021029069732797
+      },
+      {
+        "feature": "feature_1",
+        "importance": -0.552697753457526,
+        "absolute_importance": 0.552697753457526
+      },
+      {
+        "feature": "feature_12",
+        "importance": -0.5443332277221032,
+        "absolute_importance": 0.5443332277221032
+      },
+      {
+        "feature": "feature_3",
+        "importance": -0.5410592418248745,
+        "absolute_importance": 0.5410592418248745
+      },
+      {
+        "feature": "feature_0",
+        "importance": -0.511479010884971,
+        "absolute_importance": 0.511479010884971
+      },
+      {
+        "feature": "feature_2",
+        "importance": -0.4762978856101167,
+        "absolute_importance": 0.4762978856101167
+      },
+      {
+        "feature": "feature_17",
+        "importance": -0.4437842359980606,
+        "absolute_importance": 0.4437842359980606
+      },
+      {
+        "feature": "feature_19",
+        "importance": 0.4378942605795724,
+        "absolute_importance": 0.4378942605795724
+      },
+      {
+        "feature": "feature_18",
+        "importance": 0.3604915554196104,
+        "absolute_importance": 0.3604915554196104
+      },
+      {
+        "feature": "feature_11",
+        "importance": 0.24882301055625003,
+        "absolute_importance": 0.24882301055625003
+      },
+      {
+        "feature": "feature_4",
+        "importance": -0.2124792749064497,
+        "absolute_importance": 0.2124792749064497
+      },
+      {
+        "feature": "feature_9",
+        "importance": 0.19973173298709188,
+        "absolute_importance": 0.19973173298709188
+      },
+      {
+        "feature": "feature_29",
+        "importance": -0.1872507973376586,
+        "absolute_importance": 0.1872507973376586
+      },
+      {
+        "feature": "feature_8",
+        "importance": -0.16723272960824537,
+        "absolute_importance": 0.16723272960824537
+      },
+      {
+        "feature": "feature_16",
+        "importance": 0.16056252377741287,
+        "absolute_importance": 0.16056252377741287
+      },
+      {
+        "feature": "feature_14",
+        "importance": -0.1602757101854428,
+        "absolute_importance": 0.1602757101854428
+      },
+      {
+        "feature": "feature_25",
+        "importance": 0.05551412476313124,
+        "absolute_importance": 0.05551412476313124
+      }
+    ]
+  }
+}

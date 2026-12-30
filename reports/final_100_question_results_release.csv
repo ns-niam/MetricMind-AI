@@ -1,0 +1,2110 @@
+﻿question_id,category,question,expected_route,actual_route,route_match,status,seconds,output_preview
+Q001,Classification Diagnostics,Explain the confusion matrix.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:57,812 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q002,Classification Diagnostics,What is the true positive count?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:57,970 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q003,Classification Diagnostics,What is the true negative count?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.17,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:58,139 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q004,Classification Diagnostics,What is the false positive count?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.18,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:58,316 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q005,Classification Diagnostics,What is the false negative count?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.19,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:58,510 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q006,Classification Diagnostics,What is the classification accuracy?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.17,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:58,676 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q007,Classification Diagnostics,How many samples were classified correctly?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:58,838 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q008,Classification Diagnostics,How many samples were misclassified?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:58,997 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q009,Classification Diagnostics,What is the classification error rate?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.15,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:59,151 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q010,Classification Diagnostics,Show the misclassified sample IDs.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.18,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:59,327 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q011,Classification Diagnostics,What was the actual class of sample 16?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:59,485 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q012,Classification Diagnostics,What was the predicted class of sample 16?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:59,645 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q013,Classification Diagnostics,What was the confidence of sample 16?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:59,803 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q014,Classification Diagnostics,What was the actual class of sample 53?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:32:59,963 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q015,Classification Diagnostics,What was the predicted class of sample 53?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:00,125 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q016,Classification Diagnostics,What was the confidence of sample 53?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.18,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:00,302 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q017,Classification Diagnostics,Explain precision for class 0.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.17,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:00,474 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q018,Classification Diagnostics,Explain recall for class 1.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:00,639 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q019,Classification Diagnostics,What is the macro F1-score?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:00,798 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q020,Classification Diagnostics,What is the balanced accuracy?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:00,960 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q021,Classification Diagnostics,What is the Matthews correlation coefficient?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:01,116 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q022,Classification Diagnostics,What is Cohen's Kappa?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.17,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:01,282 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q023,Classification Diagnostics,Explain the classification report.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:01,450 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q024,Classification Diagnostics,Compare correct and incorrect prediction confidence.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:01,609 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q025,Classification Diagnostics,What is the mean prediction confidence?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.17,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:33:01,782 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q026,Probability Metrics,What is the ROC-AUC score?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:01,946 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q027,Probability Metrics,What is the PR-AUC score?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:02,109 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q028,Probability Metrics,What is the log loss?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:02,266 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q029,Probability Metrics,What is the Brier score?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.17,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:02,433 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q030,Probability Metrics,What is the Expected Calibration Error?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.15,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:02,586 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q031,Probability Metrics,Explain ROC-AUC.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:02,742 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q032,Probability Metrics,Explain PR-AUC.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.17,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:02,911 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q033,Probability Metrics,What does a low log loss indicate?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:03,063 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q034,Probability Metrics,What does the Brier score measure?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.15,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:03,223 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q035,Probability Metrics,What does ECE measure?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:03,378 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q036,Probability Metrics,Compare ROC-AUC and PR-AUC.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.15,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:03,533 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q037,Probability Metrics,Are the predicted probabilities well calibrated?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.15,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:03,687 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q038,Probability Metrics,Which probability metric evaluates ranking?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:03,845 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q039,Probability Metrics,Which metrics evaluate probability quality?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.15,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:04,000 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q040,Probability Metrics,How many samples were used for probability evaluation?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:04,159 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q041,Probability Metrics,Why is ROC-AUC useful?,LLM,LLM,True,COMPLETED,7.52,"ROC-AUC (Receiver Operating Characteristic - Area Under Curve) measures the model's ability to distinguish between classes across all possible classification thresholds. It evaluates ranking quality by calculating the probability that a randomly chosen positive instance will be ranked higher than a randomly chosen negative one. A score of 1.0 indicates perfect separation, while 0.5 suggests random guessing. In this experiment, the high ROC-AUC (0.995) reflects strong discriminative power on the Breast Cancer Wisconsin dataset.
+
+2026-12-30 22:33:04,303 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:33:11,675 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=102 speed=24.174345378872427 evidence_mode=llm_general
+"
+Q042,Probability Metrics,Why is PR-AUC useful?,LLM,LLM,True,COMPLETED,4.76,"PR-AUC (Precision-Recall Area Under Curve) measures the model's performance specifically in terms of precision and recall across different thresholds. It is particularly useful when dealing with imbalanced datasets or when the positive class is rare, as it focuses on the trade-off between correctly identifying positives (recall) and minimizing false positives (precision). In this experiment, the high PR-AUC (0.997) indicates excellent performance in balancing these metrics for the Breast Cancer Wisconsin dataset.
+
+2026-12-30 22:33:11,826 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:33:16,440 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=98 speed=22.425814034165956 evidence_mode=llm_general
+"
+Q043,Probability Metrics,What is probability calibration?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:16,603 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q044,Probability Metrics,Explain the difference between accuracy and ROC-AUC.,LLM,LLM,True,COMPLETED,6.09,"MetricMind AI V2-এর বিশ্লেষণ অনুযায়ী, **Accuracy** এবং **ROC-AUC** হলো মডেলের পারফরম্যান্স মাপার দুটি ভিন্ন ধরনের মেট্রিক। এদের মধ্যে মূল পার্থক্যগুলো নিচে দেওয়া হলো:
+
+### ১. সংজ্ঞা ও গণনা পদ্ধতি
+*   **Accuracy (সঠিকতা):** এটি মডেলের মোট সঠিক প্রেডিকশনের অনুপাত। এ
+
+2026-12-30 22:33:16,755 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:33:22,677 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=120 speed=21.563838305714846 evidence_mode=llm_general
+"
+Q045,Probability Metrics,Summarize all probability metrics.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.23,"Probability metrics — verified artifact values
+Dataset: sklearn_breast_cancer
+Model: StandardScaler + LogisticRegression
+Sample count: 114
+ROC-AUC: 0.995370370370
+PR-AUC: 0.997065207814
+Log Loss: 0.077746493841
+Brier Score: 0.021541277444
+Expected Calibration Error (ECE): 0.027073968424
+ECE definition: Top-label equal-width bin ECE
+ECE bins: 10
+
+2026-12-30 22:33:22,906 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_probability_metrics ollama_skipped=true
+"
+Q046,Threshold Optimization,What is the default classification threshold?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.22,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:23,130 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q047,Threshold Optimization,What is the optimized threshold?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.23,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:23,363 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q048,Threshold Optimization,Which threshold maximizes F1-score?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.26,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:23,620 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q049,Threshold Optimization,Which threshold maximizes balanced accuracy?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.17,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:23,799 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q050,Threshold Optimization,What is the Youden J statistic?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:23,962 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q051,Threshold Optimization,What is the optimized MCC?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.15,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:24,117 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q052,Threshold Optimization,Compare default and optimized thresholds.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:24,277 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q053,Threshold Optimization,What happens when the classification threshold decreases?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.15,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:24,431 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q054,Threshold Optimization,How does threshold affect precision?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.19,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:24,621 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q055,Threshold Optimization,How does threshold affect recall?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:33:24,780 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q056,Threshold Optimization,Explain the ROC curve.,LLM,LLM,True,COMPLETED,33.91,"ng along the curve involves a trade-off: lowering the threshold increases Recall (catching more actual positives) but also increases the False Positive Rate (misclassifying negatives as positives).
+    *   The ""Optimized thresholds"" in your data (e.g., 0.365 for F1 optimization) represent specific points on this curve chosen to balance precision and recall based on business or clinical needs, rather than maximizing the AUC itself.
+
+### Important Distinction:
+*   **ROC Curve**: Focuses on the trade-off between Recall and False Positive Rate. It is less affected by class imbalance than Precision-Recall curves but does not directly account for the cost of false positives vs. false negatives in a weighted manner without further analysis.
+*   **Precision-Recall (PR) Curve**: Focuses on the trade-off between Precision and Recall. Given your high class balance (42 vs 72 samples) and high performance, both curves are informative, but PR is often preferred for imbalanced datasets.
+
+**Conclusion**: Your model achieves a near-perfect separation capability (AUC $\approx$ 0.995), meaning the ROC curve would hug the top-left corner of the plot, indicating very few false positives are needed to achieve high recall.
+
+2026-12-30 22:33:24,931 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:33:58,685 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=700 speed=20.96587070736901 evidence_mode=llm_general
+"
+Q057,Threshold Optimization,Explain the precision-recall curve.,LLM,LLM,True,COMPLETED,4.12,"**Precision-Recall (PR) Curve Explanation (MetricMind AI V2 Analysis)**
+
+The **Precision-Recall (PR) curve** is a graphical plot that illustrates the trade-off between **Precision** and **Recall** as the classification threshold is varied. Unlike the ROC curve, which plots Recall against the False Positive
+
+2026-12-30 22:33:58,836 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:34:02,802 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=67 speed=23.018446708344943 evidence_mode=llm_general
+"
+Q058,Threshold Optimization,What are bootstrap confidence intervals?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.25,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:03,058 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q059,Threshold Optimization,What is the 95% confidence interval for accuracy?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.23,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:03,294 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q060,Threshold Optimization,What is the 95% confidence interval for ROC-AUC?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.21,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:03,502 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q061,Statistical Reliability,Explain statistical reliability in model evaluation.,LLM,LLM,True,COMPLETED,12.5,"Statistical reliability in model evaluation refers to the confidence we can place on a reported metric (like Accuracy or ROC-AUC) given that it is derived from a finite sample of data. In your experiment (`threshold_statistical_reliability_v1`), this was assessed using **stratified percentile bootstrap** resampling.
+
+Here is how statistical reliability applies to your specific results:
+
+### 1. The Core Concept: Estimation vs. Truth
+A metric calculated on a single test set (e.g., `accuracy = 0.982`) is an **estimate**, not the absolute truth of the model's performance on the entire population.
+*   **Observed Value:** The point estimate from your specific 114 test samples.
+*   **Uncertainty:** How much this value might vary if you retrained the model or used a different random split.
+
+2026-12-30 22:34:03,734 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:34:16,008 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=180 speed=23.63716944895849 evidence_mode=llm_general
+"
+Q062,Statistical Reliability,Why do we use bootstrap sampling?,LLM,LLM,True,COMPLETED,14.89,"Bootstrap sampling is used in your experiment (`threshold_statistical_reliability_v1`) to estimate the **uncertainty** and **stability** of your model's metrics without needing additional data or making strong distributional assumptions.
+
+Here is why it is critical for your specific results:
+
+### 1. Quantifying Uncertainty (Confidence Intervals)
+Your test set contains only **114 samples**. A single metric value (e.g., `accuracy = 0.982`) gives a point estimate, but it doesn't tell you how much that number might fluctuate if you ran the experiment again.
+*   **Without Bootstrap:** You would have to assume your 114 samples perfectly represent the population, which is risky with small datasets.
+*   **With Bootstrap:** By resampling your 114 samples 2000 times (with replacement), we create a distribution of metric values. This allows us to calculate a **95% Confidence Interval**.
+    *   *Example from your data:* The ROC-AUC is `0.995`. The bootstrap tells us the true value likely lies between
+
+2026-12-30 22:34:16,166 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:34:30,896 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=236 speed=23.057872524356345 evidence_mode=llm_general
+"
+Q063,Statistical Reliability,What does a confidence interval represent?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:31,059 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q064,Statistical Reliability,Interpret the accuracy confidence interval.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:31,215 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q065,Statistical Reliability,Interpret the precision confidence interval.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:31,377 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q066,Statistical Reliability,Interpret the recall confidence interval.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.23,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:31,604 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q067,Statistical Reliability,Interpret the specificity confidence interval.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.23,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:31,831 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q068,Statistical Reliability,Interpret the F1 confidence interval.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.21,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:32,042 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q069,Statistical Reliability,Interpret the ROC-AUC confidence interval.,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.21,"_breast_cancer
+Model: StandardScaler + LogisticRegression
+Test samples: 114
+
+Default threshold metrics:
+threshold: 0.50000000
+accuracy: 0.98245614
+precision: 0.98611111
+recall: 0.98611111
+specificity: 0.97619048
+f1: 0.98611111
+balanced_accuracy: 0.98115079
+youden_j: 0.96230159
+mcc: 0.96230159
+true_negative: 41.00000000
+false_positive: 1.00000000
+false_negative: 1.00000000
+true_positive: 71.00000000
+
+Optimized thresholds:
+f1: threshold=0.36500000, score=0.99310345
+balanced_accuracy: threshold=0.36500000, score=0.98809524
+youden_j: threshold=0.36500000, score=0.97619048
+mcc: threshold=0.36500000, score=0.98123290
+
+Bootstrap confidence intervals:
+accuracy: estimate=0.98245614, 95.0% CI [0.95614035, 1.00000000]
+precision: estimate=0.98611111, 95.0% CI [0.95888984, 1.00000000]
+recall: estimate=0.98611111, 95.0% CI [0.95833333, 1.00000000]
+specificity: estimate=0.97619048, 95.0% CI [0.92857143, 1.00000000]
+f1: estimate=0.98611111, 95.0% CI [0.96503497, 1.00000000]
+balanced_accuracy: estimate=0.98115079, 95.0% CI [0.95039683, 1.00000000]
+youden_j: estimate=0.96230159, 95.0% CI [0.90079365, 1.00000000]
+mcc: estimate=0.96230159, 95.0% CI [0.90544662, 1.00000000]
+roc_auc: estimate=0.99537037, 95.0% CI [0.98313492, 1.00000000]
+average_precision: estimate=0.99706521, 95.0% CI [0.98974599, 1.00000000]
+
+2026-12-30 22:34:32,255 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_threshold_reliability ollama_skipped=true
+"
+Q070,Statistical Reliability,Why is uncertainty estimation important?,LLM,LLM,True,COMPLETED,22.73,"chance”, it should be right ~80% of the time). Uncertainty metrics like Expected Calibration Error (ECE) help assess this alignment.
+
+### 5. **Error Analysis & Debugging**
+By identifying samples with high uncertainty, engineers can analyze failure modes, detect data distribution shifts, or find edge cases that need special handling.
+
+### 6. **Explainability & Trust**
+Stakeholders are more likely to trust a system that communicates not just *what* it predicts, but also *how sure* it is. Transparent uncertainty builds confidence in AI decisions.
+
+---
+
+In your current experiment (`classification_diagnostics_v1.json`), you already have some uncertainty-related metrics:
+- `mean_confidence`, `median_confidence`
+- `low_confidence_count`, `uncertain_prediction_count`
+- `incorrect_mean_confidence` vs `correct_mean_confidence`
+
+These show that incorrect predictions tend to have lower confidence (0.771 vs 0.959), which is a good sign—but note that even some correct predictions have low confidence, indicating potential calibration issues or hard examples.
+
+Would you like to explore how to improve uncertainty estimation (e.g., using temperature scaling, Monte Carlo dropout, or ensemble methods) in your pipeline?
+
+2026-12-30 22:34:32,457 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:34:54,993 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=488 speed=22.126210990651224 evidence_mode=llm_general
+"
+Q071,Model Evaluation,What is classification?,LLM,LLM,True,COMPLETED,13.73,"achine learning task where the goal is to predict a **categorical label** (a discrete class) for a given input based on learned patterns from training data.
+
+### Core Concept
+In classification, the model learns to map input features ($X$) to a specific output category ($y$). Unlike regression, which predicts continuous values (like house prices), classification assigns an item to one of several predefined groups.
+
+### Key Characteristics
+1.  **Discrete Outputs**: The target variable consists of distinct classes (e.g., ""Malignant"" vs. ""Benign"", ""Cat"" vs. ""Dog"", or binary True/False).
+2.  **Probabilistic Nature**: Most classifiers (like the Logistic Regression in your current experiment) output probabilities indicating the likelihood of each class, not just a hard label.
+3.  **Decision Boundary**: The model learns a boundary in the feature space that separates different classes.
+
+### Common Types
+*   **Binary Classification**: Two possible outcomes (e.g., Class 0 vs. Class 1). Your current experiment (`classification_diagnostics_v1.json`) uses this type with the Breast Cancer Wisconsin dataset (Malignant/Benign).
+*   **Multiclass Classification**: More than two classes (e.g., identifying digits 0-9 in
+
+2026-12-30 22:34:55,145 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:35:08,718 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=278 speed=21.743085268715596 evidence_mode=llm_general
+"
+Q072,Model Evaluation,What is binary classification?,LLM,LLM,True,COMPLETED,26.12," $<$ Threshold $\rightarrow$ Predict Class 0.
+
+3.  **Metrics Specific to Binary Classification**:
+    Your artifact includes metrics that are unique or most meaningful in binary settings:
+    *   **Confusion Matrix**: A $2 \times 2$ matrix showing True Positives (TP), False Positives (FP), True Negatives (TN), and False Negatives (FN).
+        *   *Your data*: TP=71, FP=1, TN=41, FN=1.
+    *   **Specificity**: The ability to correctly identify Class 0 (True Negative Rate).
+    *   **Sensitivity/Recall**: The ability to correctly identify Class 1 (True Positive Rate).
+    *   **ROC-AUC**: Measures the model's ability to distinguish between the two classes across all possible thresholds. Your estimate is `0.99537037`.
+
+### Why It Matters
+Binary classification is often used for decision-making where a clear ""Yes/No"" or ""Pass/Fail"" is required, such as:
+*   Spam detection (Spam vs. Not Spam).
+*   Disease diagnosis (Disease present vs. Absent).
+*   Fraud detection (Fraudulent transaction vs. Legitimate).
+
+In your Breast Cancer Wisconsin dataset, the model successfully distinguishes between benign and malignant tumors with high accuracy (`0.982`), demonstrating strong performance in this binary framework.
+
+2026-12-30 22:35:08,872 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:35:34,840 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=569 speed=22.191110467347908 evidence_mode=llm_general
+"
+Q073,Model Evaluation,What is a classification baseline?,LLM,LLM,True,COMPLETED,12.39,"A **classification baseline** is a simple, standard model or strategy used to establish a minimum performance threshold for comparison. It answers the question: *""How well can we do with the simplest possible approach before adding complexity?""*
+
+### Why Use a Baseline?
+1.  **Performance Benchmark**: It provides a reference point. If your complex model achieves 98% accuracy but the baseline is 50%, you know your model added significant value. If both are near 50%, your complex model might be overfitting or unnecessary.
+2.  **Detecting Data Leakage**: If a complex model performs significantly better than the baseline, it suggests the model learned real patterns. If they perform similarly despite complexity, investigate for data leakage.
+3.  **Simplicity vs. Complexity Trade-off**: Baselines (like Majority Voting) are often computationally cheap and robust. They help determine if a sophisticated algorithm is needed.
+
+### Common Classification Baselines
+
+#### 1. Majority Class Baseline (Naive)
+*   **Logic**: Always predict the most frequent class in the training data, regardless of input features.
+*   **Formula**: $\text{Accuracy} = \frac{\max(\text{count}_0, \
+
+2026-12-30 22:35:34,991 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:35:47,221 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=256 speed=22.556435364226076 evidence_mode=llm_general
+"
+Q074,Model Evaluation,What is Logistic Regression?,LLM,LLM,True,COMPLETED,34.37,"ion produces coefficients that indicate the direction and magnitude of each feature's influence on the log-odds of the positive class. *Note: These coefficients are relative to the scaled features and preprocessing steps, so they should not be interpreted as direct causal explanations without context.*
+
+### Strengths & Limitations
+*   **Strengths**:
+    *   Fast training and inference.
+    *   Provides interpretable probabilities.
+    *   Works well with linearly separable data (like the Breast Cancer dataset).
+*   **Limitations**:
+    *   Assumes a linear relationship between features and the log-odds of the outcome.
+    *   Sensitive to feature scaling (hence the `StandardScaler` usage).
+    *   Can struggle with non-linear decision boundaries unless polynomial features are added.
+
+### Interpretation Warning
+In your specific context, remember that **Logistic Regression coefficients are not causal**. They describe how changes in scaled input features correlate with the probability of a class label within the training distribution. They do not imply that changing a feature (e.g., ""mean radius"") *causes* a change in cancer status; they simply reflect the statistical association learned from the data.
+
+2026-12-30 22:35:47,477 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:36:21,602 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=684 speed=22.665328661182894 evidence_mode=llm_general
+"
+Q075,Model Evaluation,Why is feature scaling important?,LLM,LLM,True,COMPLETED,7.46,"**Feature Scaling** is the process of normalizing or standardizing input features so that they contribute equally to the analysis. In your experiment (`classification_diagnostics_v1.json`), you are using `StandardScaler`, which transforms features to have a mean of 0 and a standard deviation of 1.
+
+Here is why it is critical, specifically for **Logistic Regression**:
+
+### 1. Distance-Based Algorithms Depend on Scale
+Many algorithms (including Logistic Regression under the hood when using regularization like L2) rely on distance metrics or gradient descent optimization.
+*   **The Problem**: If one feature ranges from 0 to 1000 and another from 0 to 1,
+
+2026-12-30 22:36:21,754 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:36:29,060 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=142 speed=22.505495620145272 evidence_mode=llm_general
+"
+Q076,Model Evaluation,What is StandardScaler?,LLM,LLM,True,COMPLETED,12.82,"**StandardScaler** is a preprocessing tool (commonly found in libraries like scikit-learn) that transforms your input features so they have a **mean of 0** and a **standard deviation of 1**. This process is called **Standardization** or **Z-score normalization**.
+
+### How It Works
+For each feature $x$, the transformation is:
+$$x_{scaled} = \frac{x - \mu}{\sigma}$$
+Where:
+*   $\mu$ (mu) is the mean of the feature in the training data.
+*   $\sigma$ (sigma) is the standard deviation of the feature in the training data.
+
+### Why It Matters for Your Experiment (`StandardScaler + LogisticRegression`)
+Based on your artifact `classification_probability_v1.json`, you are using a pipeline combining `StandardScaler`
+
+2026-12-30 22:36:29,293 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:36:41,875 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=173 speed=22.124026782605092 evidence_mode=llm_general
+"
+Q077,Model Evaluation,What is overfitting?,LLM,LLM,True,COMPLETED,18.15,"s. As a result, the model performs exceptionally well on the training set but fails to generalize to new, unseen data (the test set).
+
+### Key Signs of Overfitting
+1.  **High Training Accuracy, Low Test Accuracy**: The model memorizes the training examples rather than learning rules.
+2.  **Complex Decision Boundary**: The model creates a very jagged or complex boundary that fits every single point in the training data, including outliers.
+3.  **Variance Sensitivity**: Small changes in the training data lead to large changes in the model's predictions.
+
+### Context for Your Experiment (`classification_diagnostics_v1.json`)
+In your current setup:
+*   **Dataset Size**: You have only **114 samples**. This is a relatively small dataset for complex models.
+*   **Model Complexity**: You are using **Logistic Regression**, which is inherently a linear model with low complexity (unless polynomial features are added).
+*   **Performance**: Your model achieved **98.2% accuracy** on the dataset.
+
+**Analysis**:
+With only 114 samples, achieving 98.2% accuracy suggests the model might be fitting the specific noise in this small dataset. However, Logistic Regression is less prone to severe overfitting compared to deep
+
+2026-12-30 22:36:42,104 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:37:00,021 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=299 speed=22.32745914560356 evidence_mode=llm_general
+"
+Q078,Model Evaluation,What is underfitting?,LLM,LLM,True,COMPLETED,17.07,"tterns and relationships in the data. As a result, it performs poorly on both the training data and any new, unseen test data.
+
+### Key Characteristics of Underfitting
+1.  **Low Training Accuracy**: The model fails to learn the training set well (high bias).
+2.  **High Bias**: The model makes strong assumptions about the data (e.g., assuming a linear relationship when the true relationship is non-linear).
+3.  **Inability to Generalize**: Since it doesn't even fit the training data, it will naturally fail on test data as well.
+
+### Common Causes
+*   **Model Too Simple**: Using a linear model (like basic Logistic Regression) on data that has complex, non-linear boundaries.
+*   **Insufficient Training Time**: In iterative models (like Neural Networks or Gradient Boosting), stopping training too early before the model converges.
+*   **Feature Selection Errors**: Removing important features or using irrelevant features that don't help distinguish between classes.
+*   **Over-Regularization**: Applying too much regularization (penalty on coefficients) which forces the model to be overly simple.
+
+### Context for Your Experiment (`classification_diagnostics_v1.json`)
+Looking at your specific artifact:
+*   **
+
+2026-12-30 22:37:00,267 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:37:17,105 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=276 speed=22.295281454098255 evidence_mode=llm_general
+"
+Q079,Model Evaluation,What is a training dataset?,LLM,LLM,True,COMPLETED,8.31,"A **training dataset** (or simply ""training set"") is the subset of data used to teach a machine learning model. It is the input material from which the algorithm learns patterns, relationships between features and target labels, and adjusts its internal parameters (weights/biases) to minimize error.
+
+### Key Characteristics
+1.  **Purpose**: To fit the model.
+
+2026-12-30 22:37:17,260 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:37:25,412 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=75 speed=21.950761223131536 evidence_mode=llm_general
+"
+Q080,Model Evaluation,What is a test dataset?,LLM,LLM,True,COMPLETED,11.24,"A **test dataset** (or simply ""test set"") is a separate subset of data used to evaluate the final performance of a trained machine learning model *after* it has been built and tuned on the training data.
+
+### Key Characteristics
+1.  **Purpose**: To simulate real-world conditions where the model encounters completely new, unseen data. It acts as an unbiased judge of how well the model generalizes.
+2.  **Usage Timing**: It is used **only once** at the very end of the development process. It should never be used to tune hyperparameters or select features during training, as doing so leads to ""data leakage"" and overly optimistic performance estimates.
+3.
+
+2026-12-30 22:37:25,621 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:37:36,654 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=142 speed=21.92201413290638 evidence_mode=llm_general
+"
+Q081,Model Evaluation,Why do we use stratified splitting?,LLM,LLM,True,COMPLETED,27.27,"mall Dataset Constraint**: Your dataset has only **114 samples**. With such a small size, random splitting can easily lead to highly imbalanced subsets by chance. Stratification prevents this accidental imbalance, ensuring every sample contributes meaningfully to the evaluation of both classes.
+3.  **Reliable Metrics**: Your artifact shows metrics like `balanced_accuracy` and specific confusion matrix counts (e.g., 41 True Positives for Class 0). These rely on having a sufficient number of samples from each class in the test set, which stratification guarantees.
+
+### When to Use It
+*   **Imbalanced Datasets**: Whenever one class is significantly rarer than the other.
+*   **Small Datasets**: As seen in your case (114 samples), where random chance can drastically alter class ratios.
+*   **Binary Classification**: Essential for binary problems like yours (Classes 0 and 1) to maintain the specific ratio of malignant vs. benign tumors in both training and testing phases.
+
+In summary, stratified splitting ensures that your model is evaluated on a test set that truly represents the real-world distribution of breast cancer cases, preventing misleading performance estimates due to accidental class imbalance.
+
+2026-12-30 22:37:36,807 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:38:03,920 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=534 speed=22.486374899074498 evidence_mode=llm_general
+"
+Q082,Model Evaluation,What is a random seed?,LLM,LLM,True,COMPLETED,17.72,"g., `seed=42`), you ensure that every time you run your experiment, the data splitting, shuffling, or model initialization happens in the exact same way.
+
+### Context for Your Experiment (`runtime_config.json`)
+In your artifact:
+```json
+""llm"": { ... ""seed"": 42, ... }
+```
+You have set the seed to **42**.
+
+**Why this matters for you:**
+1.  **Reproducibility**: If you run your experiment again tomorrow with the same code and `seed=42`, you will get the exact same train/test split, the same shuffled data order, and potentially the same model weights (depending on the framework). This is crucial for debugging and verifying results.
+2.  **Consistency**: It prevents ""drift"" where slight variations in random splits might make your model look better or worse purely by chance.
+3.  **Debugging**: If a bug appears, you can reset the seed to reproduce the exact state where the error occurred.
+
+**Trade-off**: The downside is that you lose the ability to find the ""best"" random split by trying many different seeds. You are locked into one specific outcome. Usually, you set a fixed seed for final reporting but might try multiple seeds during the hyperparameter tuning phase to find the most robust model configuration.
+
+2026-12-30 22:38:04,070 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:38:21,639 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=392 speed=22.64569544324125 evidence_mode=llm_general
+"
+Q083,Model Evaluation,What is reproducibility?,LLM,LLM,True,COMPLETED,8.87,"**Reproducibility** in machine learning refers to the ability to obtain the exact same results (metrics, model weights, data splits) when an experiment is run again with the same code and data, without needing to re-run the entire training process from scratch.
+
+### Why It Matters for Your Experiment
+In your artifact (`threshold_statistical_reliability_v1.json`), there is a specific field:
+```json
+""reproducibility"":
+
+2026-12-30 22:38:21,797 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:38:30,510 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=91 speed=22.62666769108283 evidence_mode=llm_general
+"
+Q084,Model Evaluation,What is a model evaluation metric?,LLM,LLM,True,COMPLETED,27.93,"ative) to total predictions.
+*   **Your Value**: `0.9825` (approx).
+*   **Context**: High accuracy is good, but it can be misleading if the dataset is imbalanced (though Breast Cancer datasets are often balanced).
+
+#### 2. Precision & Recall
+*   **Precision (`0.9861`)**: Of all the instances predicted as positive (cancer), how many were actually cancer?
+    *   *High precision* means few false alarms.
+*   **Recall (`0.9861`)**: Of all the actual cancer cases, how many did the model find?
+    *   *High recall* means few missed diagnoses (false negatives).
+
+#### 3. F1 Score
+*   **Definition**: The harmonic mean of Precision and Recall. It balances both concerns.
+*   **Your Value**: `0.9861`.
+*   **Usage**: Ideal when you need a single metric that accounts for both false positives and false negatives.
+
+#### 4. Specificity
+*   **Definition**: The ability to correctly identify negative cases (benign tumors).
+*   **Your Value**: `0.9762`.
+*   **Context**: Important in medical contexts to avoid unnecessary surgeries or anxiety for healthy patients.
+
+#### 5. ROC-AUC & Average Precision
+*   **ROC-AUC (`0.9954`)**: Measures the model's ability to distinguish between classes across *all possible thresholds*. A
+
+2026-12-30 22:38:30,663 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:38:58,441 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=529 speed=22.443436917502126 evidence_mode=llm_general
+"
+Q085,Model Evaluation,Why should multiple metrics be evaluated?,LLM,LLM,True,COMPLETED,40.73,"hen's Kappa**: These metrics account for class imbalance better than Accuracy. Your artifact shows `mcc: 0.962` and `cohen_kappa: 0.962`, confirming strong agreement beyond chance, which is vital for scientific validation.
+
+### 5. Regulatory and Ethical Compliance
+In fields like healthcare (Breast Cancer), regulations often require reporting a suite of metrics to ensure fairness across different subgroups and that the model doesn't disproportionately harm a specific group. Relying on a single metric fails this requirement.
+
+### Summary for Your Experiment
+Your experiment (`classification_baseline_v1.json`) reports **Accuracy, Balanced Accuracy, Precision, Recall, F1, Specificity, MCC, and Cohen's Kappa**. This comprehensive suite proves that:
+1.  The model is not just guessing the majority class.
+2.  It handles both classes (Benign/Malignant) equally well.
+3.  Its probability outputs are reliable (via ECE in the other artifact).
+4.  It meets high standards for medical benchmarking.
+
+**Recommendation**: Always report at least **Accuracy, Precision, Recall, F1, and a Confusion Matrix**. Add **ROC-AUC** for threshold-independent evaluation and **ECE** if you are using probabilities for decision-making.
+
+2026-12-30 22:38:58,597 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:39:39,156 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=908 speed=22.544842448919113 evidence_mode=llm_general
+"
+Q086,Metric Interpretation,Explain precision with an example.,LLM,LLM,True,COMPLETED,6.85,"Precision (সঠিক ধনাত্মক শ্রেণিবিভাগের নির্ভরযোগ্যতা) হলো এমন একটি মেট্রিক যা বলে, যখন মডেলটি কোনো স্যাম্পলকে ""পজিটিভ"" (১) হিসেবে চিহ্নিত করে, তখন সেটি আসলেই পজিতিভ হওয়ার সম্ভাবনা কত।
+
+গাণিতিকভাবে:
+$$ \text{Precision} = \frac{\text{True Positives}}{\text{True Positives}
+
+2026-12-30 22:39:39,393 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:39:46,022 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=124 speed=22.329238499136633 evidence_mode=llm_general
+"
+Q087,Metric Interpretation,Explain recall with an example.,LLM,LLM,True,COMPLETED,6.36,"**Recall**-এর সংজ্ঞা ও উদাহরণ:
+
+**সংজ্ঞা:**
+Recall (বা Sensitivity) হলো সেই মেট্রিক যা নির্দেশ করে মডেলটি কতটা সফলভাবে ""পজিটিভ"" বা ইতিবাচক ক্লাসের সব নমুনা শনাক্ত করতে পারে। এটি গণনা করা হয়:
+$$ \text{Recall} = \frac{\text{True Positives (TP)}}{\text{True Positives (TP)} + \text{
+
+2026-12-30 22:39:46,172 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:39:52,376 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=124 speed=23.259386616211305 evidence_mode=llm_general
+"
+Q088,Metric Interpretation,Explain specificity.,LLM,LLM,True,COMPLETED,15.01,"**Specificity**-এর সংজ্ঞা ও ব্যাখ্যা:
+
+**সংজ্ঞা:**
+Specificity (বা Negative Predictive Value in some contexts, but technically True Negative Rate) হলো এমন একটি মেট্রিক যা নির্দেশ করে মডেলটি কতটা সফলভাবে ""নেগেটিভ"" বা নেতিবাচক ক্লাসের সব নমুনা শনাক্ত করতে পারে। সহজ কথায়, এটি বলে যে যখন মডেলটি কোনো স্যাম্পলকে ""নেগেটিভ"" (০) হিসেবে চিহ্নিত করে, তখন সেটি আসলেই নেগেটিভ হওয়ার সম্ভাবনা কত।
+
+গাণিতিকভাবে:
+$$ \text{Specificity} = \frac{\text{True Negatives (TN)}}{\text{True Negatives (TN)} + \text{False Positives (FP)}} $$
+
+এখানে:
+*   **True Negatives (TN)**: আসলে নে
+
+2026-12-30 22:39:52,594 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:40:07,372 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=227 speed=22.318667707286835 evidence_mode=llm_general
+"
+Q089,Metric Interpretation,Explain F1-score.,LLM,LLM,True,COMPLETED,18.22,"**F1-Score**-এর সংজ্ঞা ও ব্যাখ্যা:
+
+**সংজ্ঞা:**
+F1-Score হলো **Precision** এবং **Recall**-এর একটি সমন্বিত মেট্রিক। এটি গণনা করা হয় যখন আমাদের উভয় মেট্রিকই গুরুত্বপূর্ণ, কিন্তু আমরা একসাথে উভয়কে সর্বোচ্চ করতে পারি না (যা সাধারণত হয়)। এটি Precision এবং Recall-এর **Harmonic Mean** নামক গাণিতিক মাঝারি মান।
+
+গাণিতিকভাবে:
+$$ \text{F1-Score} = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}} $$
+
+**কেন Harmonic Mean?**
+সাধারণ গড় (Arithmetic Mean) ব্যবহার করলে, যদি Precision বা Recall-এর একটি মান খুব কম হয়, তবুও গড়টি বেশি দেখাতে পারে। কিন্তু F1-Score (Harmonic Mean) এমনভাবে কাজ করে যে, যদি Precision বা Recall-এর যেকোনো একটি খুব কম হয়, তবে F1-Scoreও স্বয়ংক্রিয়ভাবে কম হয়ে যাবে। এটি মডেলকে ""সাম্যবদ্ধ"" বা balanced হতে বাধ্য করে।
+
+**উদাহরণ (আপনার এক্সপেরিমেন্টের ডেটা দিয়ে):**
+আপনার `classification_diagnostics_v1.json` ফাইলে দেখা যাচ্ছে:
+*   **Class 0 এর জন্য:** Precision = 0.976, Recall = 0.976 $\rightarrow$ F1 = 0.976
+*   **Class
+
+2026-12-30 22:40:07,611 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:40:25,608 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=391 speed=22.18000772386151 evidence_mode=llm_general
+"
+Q090,Metric Interpretation,What is the difference between micro and macro averaging?,LLM,LLM,True,COMPLETED,8.8,"**Micro Averaging** এবং **Macro Averaging**-এর মূল পার্থক্য হলো তারা কীভাবে বিভিন্ন ক্লাসের পারফরম্যান্স (Precision, Recall, F1) একত্রিত করে একটি সিঙ্গেল সংখ্যা তৈরি করে। এটি বিশেষ করে যখন আপনার ডেটাসেটে বেশি থেকে বেশি ক্লাস থাকে (যে
+
+2026-12-30 22:40:25,765 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:40:34,396 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=87 speed=22.026900161935693 evidence_mode=llm_general
+"
+Q091,Metric Interpretation,What is weighted F1-score?,LLM,LLM,True,COMPLETED,24.24,"**Weighted F1-Score**-এর সংজ্ঞা ও ব্যাখ্যা:
+
+**সংজ্ঞা:**
+Weighted F1-Score হলো একটি মেট্রিক যা বিভিন্ন ক্লাসের F1-Score-কে তাদের **সামর্থ (Support)** বা সেই ক্লাসে থাকা নমুনার সংখ্যার অনুপাতে ওজন দেয়। সহজ কথায়, এটি প্রতিটি ক্লাসের গুরুত্ব তার ডেটা পয়েন্টের সংখ্যা অনুযায়ী ঠিক করে।
+
+গাণিতিকভাবে:
+$$ \text{Weighted F1} = \sum_{i} \left( \frac{\text{Support}_i}{\text{Total Support}} \times \text{F1}_i \right) $$
+
+এখানে:
+*   $\text{Support}_i$: $i$-তম ক্লাসের নমুনার সংখ্যা।
+*   $\text{F1}_i$: $i$-তম ক্লাসের F1-Score।
+*   $\frac{\text{Support}_i}{\text{Total Support}}$: ওজন বা ভাগ।
+
+**কেন এটি প্রয়োজন?**
+যখন ডেটাসেটে ক্লাসগুলো অসমান (Imbalanced) থাকে, তখন **Macro F1**-এর মতো মেট্রিকগুলো প্রতিটি ক্লাসকে সমান গুরুত্ব দেয়, যা ছোট ক্লাসের পারফরম্যান্স বড় ক্লাসের খারাপ পারফরম্যান্স দিয়ে ঢেকে দিতে পারে। Weighted F1-Score এই সমস্যার সমাধান করে কারণ এটি বড় ক্লাসের ভুলগুলোকেও ফলাফলে প্রভাবিত করে।
+
+**আপনার এক্সপেরিমেন্টের উদাহরণ (`classification_diagnostics_v1.json`):**
+আপনার ডেটাসেটে দুটি ক্লাস আছে:
+*   **Class 0**: Support = 42, F1 = 0.976
+*   **Class 1**: Support = 72, F1 = 0.986
+
+এখানে Class 1-এর ডেটা বেশি (72টি) এবং Class 0-এর কম (42টি)।
+Weighted F1-Score গ
+
+2026-12-30 22:40:34,619 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:40:58,644 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=529 speed=22.355565823808305 evidence_mode=llm_general
+"
+Q092,Metric Interpretation,What is a confusion matrix used for?,LLM,LLM,True,COMPLETED,40.48,"agnostics_v1.json`):**
+আপনার ডেটা থেকে কনফিউশন ম্যাট্রিক্সটি হলো: `[[41, 1], [1, 71]]`।
+
+এখানে সাধারণত প্রথম সারি আসল ক্লাস (Actual) এবং প্রথম কলাম পূর্বাভাসিত ক্লাস (Predicted) বোঝায়:
+*   **Row 0 (Class 0):**
+    *   `41`: মডেলটি ৪১টি স্যাম্পল সঠিকভাবে Class 0 হিসেবে শনাক্ত করেছে (**True Negatives** - যদি আমরা Class 0-কে নেগেটিভ ধরি)।
+    *   `1`: মডেলটি ১টি স্যাম্পল ভুল করে Class 1 হিসেবে শনাক্ত করেছে (**False Positives** for Class 0)।
+*   **Row 1 (Class 1):**
+    *   `1`: মডেলটি ১টি স্যাম্পল ভুল করে Class 0 হিসেবে শনাক্ত করেছে (**False Negatives** for Class 1)।
+    *   `71`: মডেলটি ৭১টি স্যাম্পল সঠিকভাবে Class 1 হিসেবে শনাক্ত করেছে (**True Positives** - যদি আমরা Class 1-কে পজিটিভ ধরি)।
+
+**কেন এটি গুরুত্বপূর্ণ?**
+*   **Accuracy-এর ত্রুটি ঠিক করে:** যদি আপনার ডেটাসেটে Class 0 খুব বেশি থাকে (যেমন ৯৯%) এবং মডেল সবসময় Class 0 বলে, তবে Accuracy ৯৯% হবে। কিন্তু কনফিউশন ম্যাট্রিক্স দেখাবে যে এটি সবকিছু ভুল করে ফেলেছে (TP=0)।
+*   **Error Analysis:** এটি দেখায় কোন ধরনের ভুল হচ্ছে বেশি (FP নাকি FN)। আপনার ডেটাতে দেখা যাচ্ছে প্রতি ক্লাসেই ১টি করে ভুল হয়েছে, যা খুব সামঞ্জস্যপূর্ণ পারফরম্যান্স নির্দেশ করে।
+*   **Precision/Recall গণনা:** এই চারটি মান (TP, TN, FP, FN) ব্যবহার করে আমরা Precision, Recall, এবং F
+
+2026-12-30 22:40:58,799 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:41:39,124 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=906 speed=22.62551862321172 evidence_mode=llm_general
+"
+Q093,Metric Interpretation,What is a false positive?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:41:39,293 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q094,Metric Interpretation,What is a false negative?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:41:39,450 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q095,Metric Interpretation,When is recall more important than precision?,LLM,LLM,True,COMPLETED,6.52,"Recall (স্মৃতিশক্তি) তখন বেশি গুরুত্বপূর্ণ হয় যখন **False Negatives** বা ভুলভাবে নেগেটিভ হিসেবে চিহ্নিত করা উল্লেখযোগ্য ঝুঁকি বা ক্ষতি থাকে।
+
+আপনার `Breast Cancer Wisconsin` ডাটাসেট এবং `LogisticRegression` মডেলের প্রেক্ষাপটে (যেখানে `positive_label` হলো ১), নিচের কারণগুলোতে Recall-এর গুরুত
+
+2026-12-30 22:41:39,605 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:41:45,953 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=123 speed=22.868510711480273 evidence_mode=llm_general
+"
+Q096,Metric Interpretation,When is precision more important than recall?,LLM,LLM,True,COMPLETED,6.4,"Precision is generally considered more important than recall in scenarios where the cost of a **False Positive (Type I error)** is significantly higher than the cost of a **False Negative (Type II error)**.
+
+Based on the artifacts provided for your `StandardScaler + LogisticRegression` model on the Breast Cancer Wisconsin dataset, here is the technical breakdown:
+
+### 1. When Precision > Recall
+Precision becomes the priority when you need to ensure that every positive prediction is trustworthy. This is critical in:
+*   **Spam Detection:** You want to avoid marking legitimate emails as spam (False Positive), even if it
+
+2026-12-30 22:41:46,184 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:41:52,360 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=123 speed=23.5874203493086 evidence_mode=llm_general
+"
+Q097,Metric Interpretation,Why can accuracy be misleading?,LLM,LLM,True,COMPLETED,6.56,"Accuracy-এর (accuracy) মূল্য অনেক সময় বিভ্রান্তিকর হতে পারে, বিশেষ করে যখন ডেটাসেটে ক্লাসগুলোর সংখ্যা বা বন্টন অসমান থাকে। আপনার প্রদত্ত `classification_diagnostics_v1.json` এবং `threshold_statistical_reliability_v1.json` আর্টিফ্যাক্টের ভিত্তিতে এখানে বিশ্লেষণ দেওয়া হলো:
+
+### ১. ক্লাস বন্টন ও ডেটাসেট সাইজ
+আপনার
+
+2026-12-30 22:41:52,524 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:41:58,925 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=125 speed=22.52521337233619 evidence_mode=llm_general
+"
+Q098,Metric Interpretation,What is class imbalance?,LLM,LLM,True,COMPLETED,40.96,"টাসেটে ৯০% নমুনা Class A এবং ১০% নমুনা Class B থাকে, তবে মডেলটি সবকিছুই Class A হিসেবে ভুল করেও ৯০% Accuracy পাবে। এটি মডেলের দক্ষতা প্রকাশ করে না।
+২. **Bias Towards Majority:** মডেলটি সাধারণত বেশি সংখ্যক ক্লাসটির দিকে ঝুঁকে পড়ে, কারণ এটি কম সংখ্যক ক্লাসটি শেখার জন্য পর্যাপ্ত উদাহরণ পায় না।
+৩. **Metric Distortion:** Precision এবং Recall-এর মান ক্লাসের আকারের ওপর নির্ভর করে। অসামঞ্জস্যপূর্ণ ডাটাসেটে Balanced Accuracy বা F1-Score ব্যবহার করা বেশি উপযুক্ত।
+
+### আপনার মডেলের প্রেক্ষাপটে:
+আপনার `classification_diagnostics_v1.json` আর্টিফ্যাক্ট দেখায় যে:
+*   **Class 0:** Precision = 0.976, Recall = 0.976
+*   **Class 1:** Precision = 0.986, Recall = 0.986
+
+উভয় ক্লাসের পারফরম্যান্স প্রায় সমান, যা নির্দেশ করে যে মডেলটি এই নির্দিষ্ট ডাটাসেটে (যেখানে ক্লাসগুলো প্রায় সমান) ভালোভাবে কাজ করছে এবং কোনো গুরুতর অসামঞ্জস্যতার কারণে ভুল হচ্ছে না। তবে, যদি ডাটাসেটে Class 1-এর সংখ্যা হঠাৎ কমে যেত (যেমন ১০টি), তবে মডেলের Recall ক্লাস ১-এর জন্য দ্রুত পতন ঘটাতে পারে।
+
+**সারসংক্ষেপ:** Class Imbalance হলো ডাটাসেটে ক্লাসগুলোর সংখ্যার পার্থক্য। এটি মূলত Accuracy-কে মিথ্যাভাবে উচ্চ দেখাতে পারে এবং মডেলকে Majority Class-এর দিকে ঝুঁকিয়ে দিতে পারে। আপনার বর্তমান ডাটাসেটে এই সমস্যাটি খুব কম, কারণ ক্লাস দুটির আকার প্রায় সমান।
+
+2026-12-30 22:41:59,082 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:42:39,888 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=829 speed=22.34943276115191 evidence_mode=llm_general
+"
+Q099,Metric Interpretation,What is prediction confidence?,DETERMINISTIC,DETERMINISTIC,True,COMPLETED,0.16,"_error_rate: 0.01754386
+class_error_rates: [{'class': 0, 'errors': 1, 'support': 42, 'error_rate': 0.023809523809523808}, {'class': 1, 'errors': 1, 'support': 72, 'error_rate': 0.013888888888888888}]
+most_common_confusion_patterns: [{'actual_class': '1', 'predicted_class': '0', 'count': 1}, {'actual_class': '0', 'predicted_class': '1', 'count': 1}]
+
+Prediction confidence diagnostics:
+mean_confidence: 0.95538217
+median_confidence: 0.99900244
+mean_prediction_margin: 0.91076434
+mean_normalized_entropy: 0.15925194
+low_confidence_count: 6.00000000
+uncertain_prediction_count: 11.00000000
+correct_mean_confidence: 0.95866698
+incorrect_mean_confidence: 0.77143315
+confidence_threshold: 0.70000000
+uncertainty_threshold: 0.60000000
+
+Misclassified samples:
+{""index"": 16, ""sample_id"": 16, ""actual_class"": 1, ""predicted_class"": 0, ""prediction_confidence"": 0.6341381443270038, ""prediction_margin"": 0.2682762886540076, ""normalized_entropy"": 0.9474416408055214, ""class_probabilities"": {""0"": 0.6341381443270038, ""1"": 0.3658618556729962}}
+{""index"": 53, ""sample_id"": 53, ""actual_class"": 0, ""predicted_class"": 1, ""prediction_confidence"": 0.9087281477593883, ""prediction_margin"": 0.8174562955187765, ""normalized_entropy"": 0.4407009067445408, ""class_probabilities"": {""0"": 0.09127185224061174, ""1"": 0.9087281477593883}}
+
+2026-12-30 22:42:40,050 | INFO | metricmind.bot | Generated verified response session=5bb3690392e34dc39884383323c9f1ea evidence_mode=deterministic_classification_diagnostics ollama_skipped=true
+"
+Q100,Metric Interpretation,What is prediction entropy?,LLM,LLM,True,COMPLETED,6.18,"**Prediction Entropy (প্রিডিকশন এন্ট্রপি)** হলো একটি মাত্রা যা মডেলের **অনিশ্চয়তা (uncertainty)** বা অন্তর্দৃষ্টির অভাব পরিমাপ করে। এটি তথ্য তত্ত্ব (Information Theory)-এর ভিত্তিতে কাজ করে এবং লজিস্টিক রিগ্রেশনের মতো প্রোবাবিলিস্টি-ভিত্তিক মডেলগুলোর জন্য বিশেষভাবে উপযোগী।
+
+### ১. গাণিতিক ব্যাখ্যা
+ল
+
+2026-12-30 22:42:40,199 | INFO | metricmind.bot | Artifact index refreshed; count=5
+2026-12-30 22:42:46,214 | INFO | metricmind.bot | Generated response session=5bb3690392e34dc39884383323c9f1ea model=qwen3.5:9b-q4_K_M tokens=131 speed=22.930913882690348 evidence_mode=llm_general
+"
